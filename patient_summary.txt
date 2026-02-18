@@ -1,0 +1,188 @@
+=== Comparing Patient/2accca6c90584d83968c89b6b147f9ff ===
+⚠️ Patients differ. Differences:
+{
+  "extension.0.valueCodeableConcept.coding.0.display": {
+    "B": "Orthodox"
+  },
+  "extension.0.valueCodeableConcept.text": {
+    "A": "Orthodox"
+  },
+  "extension.1.valueString": {
+    "A": "Primary",
+    "B": "Primary school education"
+  },
+  "managingOrganization.reference": {
+    "A": "Organization/581881c6f8b94bb9acc7ec42be889849",
+    "B": "Organization/d441bba67d9c4725b6a4e16b13cc4613"
+  }
+}
+=== Comparing Patient/51ce62ba195a451c91844e60079c5287 ===
+⚠️ Patients differ. Differences:
+{
+  "extension.0.valueCodeableConcept.coding.0.display": {
+    "B": "Orthodox"
+  },
+  "extension.0.valueCodeableConcept.text": {
+    "A": "Orthodox"
+  },
+  "extension.1.valueString": {
+    "A": "Tertiary",
+    "B": "Tertiary education complete"
+  },
+  "extension.2": {
+    "A": {
+      "url": "http://cdr.aacahb.gov.et/TargetPopulationGroup",
+      "valueString": "General population"
+    }
+  },
+  "managingOrganization.reference": {
+    "A": "Organization/581881c6f8b94bb9acc7ec42be889849",
+    "B": "Organization/d441bba67d9c4725b6a4e16b13cc4613"
+  }
+}
+=== Comparing Patient/0e1a9442746a499ca8e0806ced218172 ===
+⚠️ Patients differ. Differences:
+{
+  "extension.0.valueCodeableConcept.coding.0.display": {
+    "B": "Orthodox"
+  },
+  "extension.0.valueCodeableConcept.text": {
+    "A": "Orthodox"
+  },
+  "managingOrganization.reference": {
+    "A": "Organization/581881c6f8b94bb9acc7ec42be889849",
+    "B": "Organization/d441bba67d9c4725b6a4e16b13cc4613"
+  }
+}
+=== Comparing Patient/804c01de79904201850852be7ed676e5 ===
+⚠️ Patients differ. Differences:
+{
+  "extension.0.valueCodeableConcept.coding.0.display": {
+    "B": "Orthodox"
+  },
+  "extension.0.valueCodeableConcept.text": {
+    "A": "Orthodox"
+  },
+  "extension.1.valueString": {
+    "A": "No education",
+    "B": "No formal education"
+  },
+  "extension.2": {
+    "A": {
+      "url": "http://cdr.aacahb.gov.et/TargetPopulationGroup",
+      "valueString": "General population"
+    }
+  },
+  "managingOrganization.reference": {
+    "A": "Organization/581881c6f8b94bb9acc7ec42be889849",
+    "B": "Organization/d441bba67d9c4725b6a4e16b13cc4613"
+  }
+}
+=== Comparing Patient/85f8a5fc4ba5425f82e9756d7f4e05c3 ===
+⚠️ Patients differ. Differences:
+{
+  "extension.0.valueCodeableConcept.coding.0.display": {
+    "B": "Orthodox"
+  },
+  "extension.0.valueCodeableConcept.text": {
+    "A": "Orthodox"
+  },
+  "extension.1.valueString": {
+    "A": "Secondary",
+    "B": "Secondary school education"
+  },
+  "managingOrganization.reference": {
+    "A": "Organization/581881c6f8b94bb9acc7ec42be889849",
+    "B": "Organization/d441bba67d9c4725b6a4e16b13cc4613"
+  }
+}
+=== Comparing Patient/863a8eef74334c4787c1c499ba8f20ee ===
+⚠️ Patients differ. Differences:
+{
+  "extension.0.valueCodeableConcept.coding.0.display": {
+    "B": "Orthodox"
+  },
+  "extension.0.valueCodeableConcept.text": {
+    "A": "Orthodox"
+  },
+  "extension.1.valueString": {
+    "A": "Secondary",
+    "B": "Secondary school education"
+  },
+  "managingOrganization.reference": {
+    "A": "Organization/581881c6f8b94bb9acc7ec42be889849",
+    "B": "Organization/d441bba67d9c4725b6a4e16b13cc4613"
+  }
+}
+=== Comparing Patient/8bd694cc53654876b4ed0fc8b63ad2c4 ===
+⚠️ Patients differ. Differences:
+{
+  "extension.0.valueCodeableConcept.coding.0.display": {
+    "B": "Orthodox"
+  },
+  "extension.0.valueCodeableConcept.text": {
+    "A": "Orthodox"
+  },
+  "extension.1.valueString": {
+    "A": "Primary",
+    "B": "Primary school education"
+  },
+  "managingOrganization.reference": {
+    "A": "Organization/581881c6f8b94bb9acc7ec42be889849",
+    "B": "Organization/d441bba67d9c4725b6a4e16b13cc4613"
+  }
+}
+=== Comparing Patient/8fa8bb1857824e1e84695da4b9a394d0 ===
+⚠️ Patients differ. Differences:
+{
+  "extension.0.valueCodeableConcept.coding.0.display": {
+    "B": "Orthodox"
+  },
+  "extension.0.valueCodeableConcept.text": {
+    "A": "Orthodox"
+  },
+  "extension.1.valueString": {
+    "A": "No education",
+    "B": "No formal education"
+  },
+  "managingOrganization.reference": {
+    "A": "Organization/581881c6f8b94bb9acc7ec42be889849",
+    "B": "Organization/d441bba67d9c4725b6a4e16b13cc4613"
+  }
+}
+=== Comparing Patient/8fb4f536293d4cf4b1c03de629599804 ===
+⚠️ Patients differ. Differences:
+{
+  "extension.0.valueCodeableConcept.coding.0.display": {
+    "B": "Orthodox"
+  },
+  "extension.0.valueCodeableConcept.text": {
+    "A": "Orthodox"
+  },
+  "extension.1.valueString": {
+    "A": "Secondary",
+    "B": "Secondary school education"
+  },
+  "managingOrganization.reference": {
+    "A": "Organization/581881c6f8b94bb9acc7ec42be889849",
+    "B": "Organization/d441bba67d9c4725b6a4e16b13cc4613"
+  }
+}
+=== Comparing Patient/99cffeb73c83411d8b18081e9c9a007d ===
+⚠️ Patients differ. Differences:
+{
+  "extension.0.valueCodeableConcept.coding.0.display": {
+    "B": "Orthodox"
+  },
+  "extension.0.valueCodeableConcept.text": {
+    "A": "Orthodox"
+  },
+  "extension.1.valueString": {
+    "A": "No education",
+    "B": "No formal education"
+  },
+  "managingOrganization.reference": {
+    "A": "Organization/581881c6f8b94bb9acc7ec42be889849",
+    "B": "Organization/d441bba67d9c4725b6a4e16b13cc4613"
+  }
+}

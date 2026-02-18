@@ -1,0 +1,173 @@
+// compare-patient-resources.js
+import axios from "axios";
+import _ from "lodash";
+import fs from "fs";
+
+// -----------------------------
+// Resources of interest
+// -----------------------------
+const resourceTypes = [
+  "Encounter",
+  "Observation",
+  "MedicationStatement",
+  "MedicationDispense",
+  "Procedure",
+  "Condition",
+  "DiagnosticReport",
+  "CarePlan",
+  "RelatedPerson",
+  "ServiceRequest",
+  "QuestionnaireResponse"
+];
+
+// -----------------------------
+// Key properties per resource type (for matching)
+// -----------------------------
+const keyProperties = {
+  Encounter: [ "type","period"],
+  Observation: ["code"],
+  MedicationStatement: ["reasonCode"],
+  MedicationDispense: ["medicationCodeableConcept"],
+  Procedure: ["code", ],
+  Condition: ["code", ],
+  DiagnosticReport: ["code", ],
+  CarePlan: [ "category"],
+  Medication: ["code"],
+  Organization: ["name"],
+  RelatedPerson: ["name"],
+  ServiceRequest: ["code"],
+  QuestionnaireResponse: ["questionnaire"]
+};
+
+// -----------------------------
+// Strip metadata and IDs for comparison
+// -----------------------------
+function stripMetadata(resource) {
+  if (!resource) return null;
+  const cloned = _.cloneDeep(resource);
+  delete cloned.meta;
+  delete cloned.text;
+  delete cloned.contained;
+  delete cloned.extension;
+  delete cloned.id; // ignore IDs
+  return cloned;
+}
+
+// -----------------------------
+// Deep diff
+// -----------------------------
+function deepDiff(obj1, obj2, path = "") {
+  let changes = {};
+  const keys = new Set([...Object.keys(obj1 || {}), ...Object.keys(obj2 || {})]);
+  for (const key of keys) {
+    const fullPath = path ? `${path}.${key}` : key;
+    if (_.isEqual(obj1?.[key], obj2?.[key])) continue;
+    if (_.isObject(obj1?.[key]) && _.isObject(obj2?.[key])) {
+      Object.assign(changes, deepDiff(obj1[key], obj2[key], fullPath));
+    } else {
+      changes[fullPath] = { A: obj1?.[key], B: obj2?.[key] };
+    }
+  }
+  return changes;
+}
+
+// -----------------------------
+// Fetch resources of a given type for a patient
+// -----------------------------
+async function fetchPatientResourcesOfType(baseUrl, patientId, resourceType, auth = null) {
+  const url = `${baseUrl}/${resourceType}?patient=${patientId}&_count=20`;
+  const options = auth ? { auth: { username: auth.username, password: auth.password } } : {};
+  const resp = await axios.get(url, options);
+  return (resp.data.entry || []).map(e => e.resource);
+}
+
+// -----------------------------
+// Compare two resources by key properties (ignore ID)
+// -----------------------------
+function isSameResourceByKey(resA, resB, resourceType) {
+  const keys = keyProperties[resourceType];
+  if (!keys) return false;
+
+  const subsetA = {};
+  const subsetB = {};
+  keys.forEach(k => {
+    subsetA[k] = _.get(resA, k);
+    subsetB[k] = _.get(resB, k);
+  });
+
+  return _.isEqual(subsetA, subsetB);
+}
+
+// -----------------------------
+// Compare all resources of a type for a patient
+// -----------------------------
+async function compareResourcesOfType(serverA, serverB, patientId, resourceType, outputFile) {
+  const results = [];
+  results.push(`=== Comparing ${resourceType} for Patient/${patientId} ===`);
+
+  const [resourcesA, resourcesB] = await Promise.all([
+    fetchPatientResourcesOfType(serverA.baseUrl, patientId, resourceType, serverA.auth),
+    fetchPatientResourcesOfType(serverB.baseUrl, patientId, resourceType, serverB.auth)
+  ]);
+
+  results.push(`Server A has ${resourcesA.length}, Server B has ${resourcesB.length}`);
+
+  const matchedB = new Set();
+
+  for (const resA of resourcesA) {
+    let matched = false;
+    for (let i = 0; i < resourcesB.length; i++) {
+      if (matchedB.has(i)) continue;
+      const resB = resourcesB[i];
+      if (isSameResourceByKey(resA, resB, resourceType)) {
+        matchedB.add(i);
+        matched = true;
+
+        // Compare full JSON ignoring ID
+        const strippedA = stripMetadata(resA);
+        const strippedB = stripMetadata(resB);
+        if (_.isEqual(strippedA, strippedB)) {
+          results.push(`✅ ${resourceType} JSON matches`);
+        } else {
+          results.push(`⚠️ ${resourceType} JSON differs`);
+          results.push(JSON.stringify(deepDiff(strippedA, strippedB), null, 2));
+        }
+        break;
+      }
+    }
+    if (!matched) {
+      results.push(`❌ ${resourceType} missing or unmatched in Server B`);
+    }
+  }
+
+  fs.appendFileSync(outputFile, results.join("\n") + "\n", "utf8");
+}
+
+// -----------------------------
+// Compare patient resources
+// -----------------------------
+async function comparePatientResources(serverA, serverB, patientId, outputFile) {
+  for (const type of resourceTypes) {
+    await compareResourcesOfType(serverA, serverB, patientId, type, outputFile);
+  }
+  console.log(`✅ Patient ${patientId} comparison completed. See ${outputFile}`);
+}
+
+// -----------------------------
+// CLI
+// -----------------------------
+const args = process.argv.slice(2);
+if (args.length < 6) {
+  console.error("Usage:");
+  console.error("  node compare-patient-resources.js <serverAUrl> <username> <password> <serverBUrl> <patientId> <outputFile>");
+  process.exit(1);
+}
+
+const [serverAUrl, username, password, serverBUrl, patientId, outputFile] = args;
+
+const serverA = { baseUrl: serverAUrl, auth: { username, password } };
+const serverB = { baseUrl: serverBUrl, auth: null };
+
+(async () => {
+  await comparePatientResources(serverA, serverB, patientId, outputFile);
+})();

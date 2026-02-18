@@ -1,0 +1,52 @@
+=== Comparing Patient/51ce62ba195a451c91844e60079c5287 ===
+⚠️ Patients differ. Differences:
+{
+  "extension.2": {
+    "A": {
+      "url": "http://cdr.aacahb.gov.et/TargetPopulationGroup",
+      "valueString": "General population"
+    }
+  }
+}
+=== Comparing Patient/0e1a9442746a499ca8e0806ced218172 ===
+✅ Patients are identical
+=== Comparing Patient/804c01de79904201850852be7ed676e5 ===
+⚠️ Patients differ. Differences:
+{
+  "extension.1.valueString": {
+    "A": "No education",
+    "B": "No Education"
+  },
+  "extension.2": {
+    "A": {
+      "url": "http://cdr.aacahb.gov.et/TargetPopulationGroup",
+      "valueString": "General population"
+    }
+  }
+}
+=== Comparing Patient/85f8a5fc4ba5425f82e9756d7f4e05c3 ===
+✅ Patients are identical
+=== Comparing Patient/863a8eef74334c4787c1c499ba8f20ee ===
+✅ Patients are identical
+=== Comparing Patient/8bd694cc53654876b4ed0fc8b63ad2c4 ===
+✅ Patients are identical
+=== Comparing Patient/8fa8bb1857824e1e84695da4b9a394d0 ===
+⚠️ Patients differ. Differences:
+{
+  "extension.1.valueString": {
+    "A": "No education",
+    "B": "No Education"
+  }
+}
+=== Comparing Patient/8fb4f536293d4cf4b1c03de629599804 ===
+✅ Patients are identical
+=== Comparing Patient/99cffeb73c83411d8b18081e9c9a007d ===
+⚠️ Patients differ. Differences:
+{
+  "extension.1.valueString": {
+    "A": "No education",
+    "B": "No Education"
+  }
+}
+=== Comparing Patient/a7be1cdf637a4899a84cfb3b7a78f1d9 ===
+✅ Patients are identical

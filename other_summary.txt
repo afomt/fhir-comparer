@@ -1,0 +1,1747 @@
+=== Comparing resources for Patient/2accca6c90584d83968c89b6b147f9ff ===
+Comparing Encounter 390906007|2023-05-15|2023-05-15 with Server B...
+⚠️ Observation unknown differs:
+{
+  "partOf.0.reference": {
+    "A": "MedicationDispense/2233529bbaa9480b9b41a9a56b5362cd",
+    "B": "MedicationDispense/4495c9c51db64b93b41bade46721abb9"
+  },
+  "encounter.reference": {
+    "A": "Encounter/0d82cfc5c8df450f8477e9551f83688c",
+    "B": "Encounter/23d0a794860d48539ff9643f210fb350"
+  }
+}
+⚠️ Observation [object Object] differs:
+{
+  "category.0.coding.0.code": {
+    "A": "laboratory",
+    "B": "vital-signs"
+  },
+  "category.0.coding.0.display": {
+    "A": "Laboratory",
+    "B": "Vital Signs"
+  },
+  "category.0.text": {
+    "A": "Laboratory",
+    "B": "Vital Signs"
+  },
+  "code.coding.0.code": {
+    "A": "54038-5",
+    "B": "29463-7"
+  },
+  "code.coding.0.display": {
+    "B": "Body weight"
+  },
+  "code.text": {
+    "A": "cervical cancer screening tests",
+    "B": "Weight"
+  },
+  "encounter.reference": {
+    "A": "Encounter/0d82cfc5c8df450f8477e9551f83688c",
+    "B": "Encounter/23d0a794860d48539ff9643f210fb350"
+  },
+  "valueQuantity": {
+    "B": {
+      "value": 50,
+      "unit": "kilogram"
+    }
+  }
+}
+⚠️ Observation [object Object] differs:
+{
+  "encounter.reference": {
+    "A": "Encounter/0d82cfc5c8df450f8477e9551f83688c",
+    "B": "Encounter/23d0a794860d48539ff9643f210fb350"
+  },
+  "valueQuantity.system": {
+    "A": "http://unitsofmeasure.org"
+  },
+  "valueQuantity.code": {
+    "A": "kilogram"
+  }
+}
+⚠️ Observation [object Object] differs:
+{
+  "category.0.coding.0.code": {
+    "A": "laboratory",
+    "B": "vital-signs"
+  },
+  "category.0.coding.0.display": {
+    "B": "Vital Signs"
+  },
+  "category.0.text": {
+    "A": "Laboratory",
+    "B": "Vital Signs"
+  },
+  "code.coding.0.system": {
+    "A": "http://snomed.info/sct",
+    "B": "http://loinc.org"
+  },
+  "code.coding.0.code": {
+    "A": "315124004",
+    "B": "29463-7"
+  },
+  "code.coding.0.display": {
+    "A": "Human immunodeficiency virus viral load",
+    "B": "Body weight"
+  },
+  "code.text": {
+    "A": "Viral load count",
+    "B": "Weight"
+  },
+  "encounter.reference": {
+    "A": "Encounter/0d82cfc5c8df450f8477e9551f83688c",
+    "B": "Encounter/23d0a794860d48539ff9643f210fb350"
+  },
+  "valueQuantity": {
+    "B": {
+      "value": 50,
+      "unit": "kilogram"
+    }
+  }
+}
+⚠️ Observation [object Object] differs:
+{
+  "category.0.coding.0.code": {
+    "A": "social-history",
+    "B": "vital-signs"
+  },
+  "category.0.coding.0.display": {
+    "A": "Social History",
+    "B": "Vital Signs"
+  },
+  "category.0.text": {
+    "A": "Social History",
+    "B": "Vital Signs"
+  },
+  "code.coding.0.system": {
+    "A": "http://snomed.info/sct",
+    "B": "http://loinc.org"
+  },
+  "code.coding.0.code": {
+    "A": "87276001",
+    "B": "29463-7"
+  },
+  "code.coding.0.display": {
+    "A": "Nutritional status",
+    "B": "Body weight"
+  },
+  "code.text": {
+    "A": "Nutritional status",
+    "B": "Weight"
+  },
+  "encounter.reference": {
+    "A": "Encounter/0d82cfc5c8df450f8477e9551f83688c",
+    "B": "Encounter/23d0a794860d48539ff9643f210fb350"
+  },
+  "valueCodeableConcept": {
+    "A": {
+      "coding": [
+        {
+          "system": "http://snomed.info/sct",
+          "code": "414915002",
+          "display": "Obese"
+        }
+      ],
+      "text": "Obese"
+    }
+  },
+  "valueQuantity": {
+    "B": {
+      "value": 50,
+      "unit": "kilogram"
+    }
+  }
+}
+⚠️ Procedure [object Object] differs:
+{
+  "extension": {
+    "A": [
+      {
+        "url": "http://cdr.aacahb.gov.et/outcome-reason",
+        "valueString": "-1"
+      }
+    ]
+  },
+  "status": {
+    "A": "completed",
+    "B": "not-done"
+  },
+  "category.coding.0.code": {
+    "A": "386053000",
+    "B": "409063005"
+  },
+  "category.coding.0.display": {
+    "B": "Counselling"
+  },
+  "category.text": {
+    "A": "Assessment"
+  },
+  "code.text": {
+    "A": "Eligible for TPT"
+  },
+  "code.coding": {
+    "B": [
+      {
+        "system": "http://cdr.aacahb.gov.et/cc-counselling",
+        "code": "cc-screening-counseled",
+        "display": "Counseled for Cervical Cancer Screening"
+      }
+    ]
+  },
+  "encounter.reference": {
+    "A": "Encounter/0d82cfc5c8df450f8477e9551f83688c",
+    "B": "Encounter/23d0a794860d48539ff9643f210fb350"
+  },
+  "outcome": {
+    "A": {
+      "text": "Yes"
+    }
+  }
+}
+⚠️ Procedure [object Object] differs:
+{
+  "status": {
+    "A": "completed",
+    "B": "not-done"
+  },
+  "category.coding.0.code": {
+    "A": "108252007",
+    "B": "409063005"
+  },
+  "category.coding.0.display": {
+    "B": "Counselling"
+  },
+  "category.text": {
+    "A": "Laboratory procedure"
+  },
+  "code.coding.0.system": {
+    "A": "http://snomed.info/sct",
+    "B": "http://cdr.aacahb.gov.et/cc-counselling"
+  },
+  "code.coding.0.code": {
+    "A": "315124004",
+    "B": "cc-screening-counseled"
+  },
+  "code.coding.0.display": {
+    "A": "Human immunodeficiency virus viral load",
+    "B": "Counseled for Cervical Cancer Screening"
+  },
+  "code.text": {
+    "A": "viral load"
+  },
+  "encounter.reference": {
+    "A": "Encounter/0d82cfc5c8df450f8477e9551f83688c",
+    "B": "Encounter/23d0a794860d48539ff9643f210fb350"
+  }
+}
+⚠️ Procedure [object Object] differs:
+{
+  "status": {
+    "A": "completed",
+    "B": "not-done"
+  },
+  "category.coding.0.code": {
+    "A": "20135006",
+    "B": "409063005"
+  },
+  "category.coding.0.display": {
+    "B": "Counselling"
+  },
+  "category.text": {
+    "A": "Screening procedure"
+  },
+  "code.coding.0.system": {
+    "A": "http://snomed.info/sct",
+    "B": "http://cdr.aacahb.gov.et/cc-counselling"
+  },
+  "code.coding.0.code": {
+    "A": "171126009",
+    "B": "cc-screening-counseled"
+  },
+  "code.coding.0.display": {
+    "B": "Counseled for Cervical Cancer Screening"
+  },
+  "code.text": {
+    "A": "Tuberculosis screening"
+  },
+  "encounter.reference": {
+    "A": "Encounter/0d82cfc5c8df450f8477e9551f83688c",
+    "B": "Encounter/23d0a794860d48539ff9643f210fb350"
+  },
+  "performedDateTime": {
+    "A": "2023-05-15"
+  },
+  "outcome": {
+    "A": {
+      "coding": [
+        {
+          "system": "http://snomed.info/sct",
+          "code": "10828004"
+        }
+      ],
+      "text": "Positive"
+    }
+  },
+  "followUp": {
+    "A": [
+      {
+        "coding": [
+          {
+            "system": "http://cdr.aacahb.gov.et/specimen-sent",
+            "code": "no"
+          }
+        ],
+        "text": "Specimen not sent to reference laboratory for testing"
+      }
+    ]
+  }
+}
+⚠️ Procedure [object Object] differs:
+{
+  "category.coding.0.code": {
+    "A": "20135006",
+    "B": "409063005"
+  },
+  "category.coding.0.display": {
+    "B": "Counselling"
+  },
+  "category.text": {
+    "A": "Screening"
+  },
+  "code.coding.0.system": {
+    "A": "http://snomed.info/sct",
+    "B": "http://cdr.aacahb.gov.et/cc-counselling"
+  },
+  "code.coding.0.code": {
+    "A": "243877001",
+    "B": "cc-screening-counseled"
+  },
+  "code.coding.0.display": {
+    "A": "Cancer cervix screening status",
+    "B": "Counseled for Cervical Cancer Screening"
+  },
+  "code.text": {
+    "A": "Cervical cancer screening"
+  },
+  "encounter.reference": {
+    "A": "Encounter/0d82cfc5c8df450f8477e9551f83688c",
+    "B": "Encounter/23d0a794860d48539ff9643f210fb350"
+  }
+}
+⚠️ Procedure [object Object] differs:
+{
+  "category.coding.0.display": {
+    "B": "Counselling"
+  },
+  "category.text": {
+    "A": "Counselling"
+  },
+  "code.coding.0.display": {
+    "B": "Counseled for Cervical Cancer Screening"
+  },
+  "code.text": {
+    "A": "Counseled for Cervical Cancer Screening"
+  },
+  "encounter.reference": {
+    "A": "Encounter/0d82cfc5c8df450f8477e9551f83688c",
+    "B": "Encounter/23d0a794860d48539ff9643f210fb350"
+  },
+  "outcome": {
+    "A": {
+      "coding": [
+        {
+          "system": "http://cdr.aacahb.gov.et/cervical-cancer-accepted",
+          "code": "no",
+          "display": "Didnt accept cervical cancer screening"
+        }
+      ],
+      "text": "Didnt accept cervical cancer screening"
+    }
+  }
+}
+❌ CarePlan [object Object] missing on Server B
+⚠️ QuestionnaireResponse PregnancyStatus differs:
+{
+  "encounter.reference": {
+    "A": "Encounter/0d82cfc5c8df450f8477e9551f83688c",
+    "B": "Encounter/23d0a794860d48539ff9643f210fb350"
+  },
+  "item.0.answer.0.item.0.answer": {
+    "B": [
+      {
+        "valueBoolean": false
+      }
+    ]
+  },
+  "item.0.answer.0.item.1": {
+    "B": {
+      "linkId": "pregnant.referred-to-pmtct",
+      "text": "Referred to PMTCT"
+    }
+  }
+}
+⚠️ QuestionnaireResponse ARTEligibility differs:
+{
+  "encounter.reference": {
+    "A": "Encounter/0d82cfc5c8df450f8477e9551f83688c",
+    "B": "Encounter/23d0a794860d48539ff9643f210fb350"
+  },
+  "item.1.linkId": {
+    "A": "eligbility",
+    "B": "eligiblity"
+  },
+  "item.1.item.0.answer.0.valueBoolean": {
+    "A": true,
+    "B": false
+  },
+  "item.1.item.0.answer.0.item": {
+    "A": [
+      {
+        "linkId": "eligbility.eligbile.why",
+        "text": "Why Eligible"
+      }
+    ]
+  }
+}
+Comparing Encounter 390906007|2023-03-05|2023-03-05 with Server B...
+⚠️ Observation [object Object] differs:
+{
+  "category.0.coding.0.code": {
+    "A": "laboratory",
+    "B": "vital-signs"
+  },
+  "category.0.coding.0.display": {
+    "A": "Laboratory",
+    "B": "Vital Signs"
+  },
+  "category.0.text": {
+    "A": "Laboratory",
+    "B": "Vital Signs"
+  },
+  "code.coding.0.code": {
+    "A": "54038-5",
+    "B": "29463-7"
+  },
+  "code.coding.0.display": {
+    "B": "Body weight"
+  },
+  "code.text": {
+    "A": "cervical cancer screening tests",
+    "B": "Weight"
+  },
+  "encounter.reference": {
+    "A": "Encounter/d5b9696cbe1047abbdc9291afd95c98e",
+    "B": "Encounter/ed6e24a36bf24486a16977c62615bfd6"
+  },
+  "valueCodeableConcept": {
+    "A": {
+      "coding": [
+        {
+          "system": "http://cdr.aacahb.gov.et/cc-screen-result",
+          "code": "via-positive-cryo-thermo-coagulation-eligible",
+          "display": "VIA Positive: Eligible for Cryo/thermo-coagulation"
+        }
+      ]
+    }
+  },
+  "method": {
+    "A": {
+      "coding": [
+        {
+          "system": "http://cdr.aacahb.gov.et/cc-screen-method",
+          "code": "via-test",
+          "display": "VIA test"
+        }
+      ],
+      "text": "VIA test"
+    }
+  },
+  "valueQuantity": {
+    "B": {
+      "value": 50,
+      "unit": "kilogram"
+    }
+  }
+}
+⚠️ Observation unknown differs:
+{
+  "partOf.0.reference": {
+    "A": "MedicationDispense/2014b34ea7804b5096cdbf179e000058",
+    "B": "MedicationDispense/d0bd9b4264384cf8abca14af252502af"
+  },
+  "encounter.reference": {
+    "A": "Encounter/d5b9696cbe1047abbdc9291afd95c98e",
+    "B": "Encounter/ed6e24a36bf24486a16977c62615bfd6"
+  }
+}
+⚠️ Observation [object Object] differs:
+{
+  "category.0.coding.0.code": {
+    "A": "social-history",
+    "B": "vital-signs"
+  },
+  "category.0.coding.0.display": {
+    "A": "Social History",
+    "B": "Vital Signs"
+  },
+  "category.0.text": {
+    "A": "Social History",
+    "B": "Vital Signs"
+  },
+  "code.coding.0.system": {
+    "A": "http://snomed.info/sct",
+    "B": "http://loinc.org"
+  },
+  "code.coding.0.code": {
+    "A": "87276001",
+    "B": "29463-7"
+  },
+  "code.coding.0.display": {
+    "A": "Nutritional status",
+    "B": "Body weight"
+  },
+  "code.text": {
+    "A": "Nutritional status",
+    "B": "Weight"
+  },
+  "encounter.reference": {
+    "A": "Encounter/d5b9696cbe1047abbdc9291afd95c98e",
+    "B": "Encounter/ed6e24a36bf24486a16977c62615bfd6"
+  },
+  "valueCodeableConcept": {
+    "A": {
+      "coding": [
+        {
+          "system": "http://snomed.info/sct",
+          "code": "414915002",
+          "display": "Obese"
+        }
+      ],
+      "text": "Obese"
+    }
+  },
+  "valueQuantity": {
+    "B": {
+      "value": 50,
+      "unit": "kilogram"
+    }
+  }
+}
+⚠️ Procedure [object Object] differs:
+{
+  "category.coding.0.display": {
+    "B": "Screening"
+  },
+  "category.text": {
+    "A": "Screening procedure"
+  },
+  "code.coding.0.code": {
+    "A": "171126009",
+    "B": "243877001"
+  },
+  "code.coding.0.display": {
+    "B": "Cancer cervix screening status"
+  },
+  "code.text": {
+    "A": "Tuberculosis screening",
+    "B": "Cervical cancer screening"
+  },
+  "encounter.reference": {
+    "A": "Encounter/d5b9696cbe1047abbdc9291afd95c98e",
+    "B": "Encounter/ed6e24a36bf24486a16977c62615bfd6"
+  },
+  "performedDateTime": {
+    "A": "2023-03-05",
+    "B": "2023-03-05T00:00:00+03:00"
+  },
+  "outcome": {
+    "A": {
+      "coding": [
+        {
+          "system": "http://snomed.info/sct",
+          "code": "10828004"
+        }
+      ],
+      "text": "Positive"
+    }
+  },
+  "followUp": {
+    "A": [
+      {
+        "coding": [
+          {
+            "system": "http://cdr.aacahb.gov.et/specimen-sent",
+            "code": "no"
+          }
+        ],
+        "text": "Specimen not sent to reference laboratory for testing"
+      }
+    ]
+  },
+  "extension": {
+    "B": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/procedure-method",
+        "valueString": "Initial visit"
+      }
+    ]
+  }
+}
+⚠️ Procedure [object Object] differs:
+{
+  "category.coding.0.code": {
+    "A": "409063005",
+    "B": "20135006"
+  },
+  "category.coding.0.display": {
+    "B": "Screening"
+  },
+  "category.text": {
+    "A": "Counselling"
+  },
+  "code.coding.0.system": {
+    "A": "http://cdr.aacahb.gov.et/cc-counselling",
+    "B": "http://snomed.info/sct"
+  },
+  "code.coding.0.code": {
+    "A": "cc-screening-counseled",
+    "B": "243877001"
+  },
+  "code.coding.0.display": {
+    "B": "Cancer cervix screening status"
+  },
+  "code.text": {
+    "A": "Counseled for Cervical Cancer Screening",
+    "B": "Cervical cancer screening"
+  },
+  "encounter.reference": {
+    "A": "Encounter/d5b9696cbe1047abbdc9291afd95c98e",
+    "B": "Encounter/ed6e24a36bf24486a16977c62615bfd6"
+  },
+  "outcome": {
+    "A": {
+      "coding": [
+        {
+          "system": "http://cdr.aacahb.gov.et/cervical-cancer-accepted",
+          "code": "yes",
+          "display": "Accepted cervical cancer screening"
+        }
+      ],
+      "text": "Accepted cervical cancer screening"
+    }
+  },
+  "extension": {
+    "B": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/procedure-method",
+        "valueString": "Initial visit"
+      }
+    ]
+  },
+  "performedDateTime": {
+    "B": "2023-03-05T00:00:00+03:00"
+  }
+}
+⚠️ Procedure [object Object] differs:
+{
+  "extension.0.url": {
+    "A": "http://cdr.aacahb.gov.et/outcome-reason",
+    "B": "http://hl7.org/fhir/StructureDefinition/procedure-method"
+  },
+  "extension.0.valueString": {
+    "A": "-1",
+    "B": "Initial visit"
+  },
+  "category.coding.0.code": {
+    "A": "386053000",
+    "B": "20135006"
+  },
+  "category.coding.0.display": {
+    "B": "Screening"
+  },
+  "category.text": {
+    "A": "Assessment"
+  },
+  "code.text": {
+    "A": "Eligible for TPT",
+    "B": "Cervical cancer screening"
+  },
+  "code.coding": {
+    "B": [
+      {
+        "system": "http://snomed.info/sct",
+        "code": "243877001",
+        "display": "Cancer cervix screening status"
+      }
+    ]
+  },
+  "encounter.reference": {
+    "A": "Encounter/d5b9696cbe1047abbdc9291afd95c98e",
+    "B": "Encounter/ed6e24a36bf24486a16977c62615bfd6"
+  },
+  "outcome": {
+    "A": {
+      "text": "Yes"
+    }
+  },
+  "performedDateTime": {
+    "B": "2023-03-05T00:00:00+03:00"
+  }
+}
+⚠️ Procedure [object Object] differs:
+{
+  "extension.0.valueString": {
+    "A": "1st time screening",
+    "B": "Initial visit"
+  },
+  "category.coding.0.display": {
+    "B": "Screening"
+  },
+  "category.text": {
+    "A": "Screening"
+  },
+  "encounter.reference": {
+    "A": "Encounter/d5b9696cbe1047abbdc9291afd95c98e",
+    "B": "Encounter/ed6e24a36bf24486a16977c62615bfd6"
+  },
+  "performedDateTime": {
+    "A": "2023-03-05",
+    "B": "2023-03-05T00:00:00+03:00"
+  }
+}
+⚠️ Procedure [object Object] differs:
+{
+  "category.coding.0.code": {
+    "A": "108252007",
+    "B": "20135006"
+  },
+  "category.coding.0.display": {
+    "B": "Screening"
+  },
+  "category.text": {
+    "A": "Laboratory procedure"
+  },
+  "code.coding.0.code": {
+    "A": "315124004",
+    "B": "243877001"
+  },
+  "code.coding.0.display": {
+    "A": "Human immunodeficiency virus viral load",
+    "B": "Cancer cervix screening status"
+  },
+  "code.text": {
+    "A": "viral load",
+    "B": "Cervical cancer screening"
+  },
+  "encounter.reference": {
+    "A": "Encounter/d5b9696cbe1047abbdc9291afd95c98e",
+    "B": "Encounter/ed6e24a36bf24486a16977c62615bfd6"
+  },
+  "extension": {
+    "B": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/procedure-method",
+        "valueString": "Initial visit"
+      }
+    ]
+  },
+  "performedDateTime": {
+    "B": "2023-03-05T00:00:00+03:00"
+  }
+}
+❌ CarePlan [object Object] missing on Server B
+⚠️ QuestionnaireResponse PregnancyStatus differs:
+{
+  "encounter.reference": {
+    "A": "Encounter/d5b9696cbe1047abbdc9291afd95c98e",
+    "B": "Encounter/ed6e24a36bf24486a16977c62615bfd6"
+  },
+  "item.0.answer.0.item.1": {
+    "B": {
+      "linkId": "pregnant.referred-to-pmtct",
+      "text": "Referred to PMTCT"
+    }
+  }
+}
+⚠️ QuestionnaireResponse ARTEligibility differs:
+{
+  "encounter.reference": {
+    "A": "Encounter/d5b9696cbe1047abbdc9291afd95c98e",
+    "B": "Encounter/ed6e24a36bf24486a16977c62615bfd6"
+  },
+  "item.1.linkId": {
+    "A": "eligbility",
+    "B": "eligiblity"
+  },
+  "item.1.item.0.answer.0.item": {
+    "A": [
+      {
+        "linkId": "eligbility.eligbile.why",
+        "text": "Why Eligible"
+      }
+    ]
+  }
+}
+Comparing Encounter 390906007|2022-08-08|2022-08-08 with Server B...
+⚠️ Observation unknown differs:
+{
+  "partOf.0.reference": {
+    "A": "MedicationDispense/f7beb0f6ba5641489bf5a1e1aba9fb0d",
+    "B": "MedicationDispense/15d4690126504764868ef17877e8c4fd"
+  },
+  "encounter.reference": {
+    "A": "Encounter/4e63e3506311475f891ecc883c1d8eef",
+    "B": "Encounter/9d2078d174174d578e54aa52e389ae12"
+  }
+}
+⚠️ Observation [object Object] differs:
+{
+  "category.0.coding.0.code": {
+    "A": "laboratory",
+    "B": "vital-signs"
+  },
+  "category.0.coding.0.display": {
+    "B": "Vital Signs"
+  },
+  "category.0.text": {
+    "A": "Laboratory",
+    "B": "Vital Signs"
+  },
+  "code.coding.0.system": {
+    "A": "http://snomed.info/sct",
+    "B": "http://loinc.org"
+  },
+  "code.coding.0.code": {
+    "A": "315124004",
+    "B": "29463-7"
+  },
+  "code.coding.0.display": {
+    "A": "Human immunodeficiency virus viral load",
+    "B": "Body weight"
+  },
+  "code.text": {
+    "A": "Viral load count",
+    "B": "Weight"
+  },
+  "encounter.reference": {
+    "A": "Encounter/4e63e3506311475f891ecc883c1d8eef",
+    "B": "Encounter/9d2078d174174d578e54aa52e389ae12"
+  },
+  "valueQuantity": {
+    "B": {
+      "value": 49,
+      "unit": "kilogram"
+    }
+  }
+}
+⚠️ Observation [object Object] differs:
+{
+  "encounter.reference": {
+    "A": "Encounter/4e63e3506311475f891ecc883c1d8eef",
+    "B": "Encounter/9d2078d174174d578e54aa52e389ae12"
+  },
+  "valueQuantity.system": {
+    "A": "http://unitsofmeasure.org"
+  },
+  "valueQuantity.code": {
+    "A": "kilogram"
+  }
+}
+⚠️ Observation [object Object] differs:
+{
+  "category.0.coding.0.code": {
+    "A": "social-history",
+    "B": "vital-signs"
+  },
+  "category.0.coding.0.display": {
+    "A": "Social History",
+    "B": "Vital Signs"
+  },
+  "category.0.text": {
+    "A": "Social History",
+    "B": "Vital Signs"
+  },
+  "code.coding.0.system": {
+    "A": "http://snomed.info/sct",
+    "B": "http://loinc.org"
+  },
+  "code.coding.0.code": {
+    "A": "87276001",
+    "B": "29463-7"
+  },
+  "code.coding.0.display": {
+    "A": "Nutritional status",
+    "B": "Body weight"
+  },
+  "code.text": {
+    "A": "Nutritional status",
+    "B": "Weight"
+  },
+  "encounter.reference": {
+    "A": "Encounter/4e63e3506311475f891ecc883c1d8eef",
+    "B": "Encounter/9d2078d174174d578e54aa52e389ae12"
+  },
+  "valueCodeableConcept": {
+    "A": {
+      "coding": [
+        {
+          "system": "http://snomed.info/sct",
+          "code": "414915002",
+          "display": "Obese"
+        }
+      ],
+      "text": "Obese"
+    }
+  },
+  "valueQuantity": {
+    "B": {
+      "value": 49,
+      "unit": "kilogram"
+    }
+  }
+}
+⚠️ Procedure [object Object] differs:
+{
+  "extension": {
+    "A": [
+      {
+        "url": "http://hl7.org/fhir/StructureDefinition/procedure-method",
+        "valueString": "Routine"
+      }
+    ]
+  },
+  "category.coding.0.code": {
+    "A": "108252007",
+    "B": "20135006"
+  },
+  "category.coding.0.display": {
+    "B": "Screening procedure"
+  },
+  "category.text": {
+    "A": "Laboratory procedure"
+  },
+  "code.coding.0.code": {
+    "A": "315124004",
+    "B": "171126009"
+  },
+  "code.coding.0.display": {
+    "A": "Human immunodeficiency virus viral load",
+    "B": "Tuberculosis screening"
+  },
+  "code.text": {
+    "A": "viral load"
+  },
+  "encounter.reference": {
+    "A": "Encounter/4e63e3506311475f891ecc883c1d8eef",
+    "B": "Encounter/9d2078d174174d578e54aa52e389ae12"
+  },
+  "reasonCode": {
+    "A": [
+      {
+        "text": "2nd VL at 12 month post ART"
+      }
+    ]
+  },
+  "report": {
+    "A": [
+      {
+        "reference": "DiagnosticReport/ec5b195da1e645ec8acaa888763aaa85"
+      }
+    ]
+  },
+  "performedDateTime": {
+    "B": "2022-08-08T00:00:00+03:00"
+  },
+  "outcome": {
+    "B": {
+      "coding": [
+        {
+          "system": "http://snomed.info/sct",
+          "code": "260385009",
+          "display": "Negative"
+        }
+      ]
+    }
+  },
+  "followUp": {
+    "B": [
+      {
+        "coding": [
+          {
+            "system": "http://snomed.info/sct",
+            "code": "261665006",
+            "display": "Unknown"
+          }
+        ]
+      }
+    ]
+  }
+}
+⚠️ Procedure [object Object] differs:
+{
+  "category.coding.0.display": {
+    "B": "Screening procedure"
+  },
+  "category.text": {
+    "A": "Screening procedure"
+  },
+  "code.coding.0.display": {
+    "B": "Tuberculosis screening"
+  },
+  "code.text": {
+    "A": "Tuberculosis screening"
+  },
+  "encounter.reference": {
+    "A": "Encounter/4e63e3506311475f891ecc883c1d8eef",
+    "B": "Encounter/9d2078d174174d578e54aa52e389ae12"
+  },
+  "performedDateTime": {
+    "A": "2022-08-08",
+    "B": "2022-08-08T00:00:00+03:00"
+  },
+  "outcome.coding.0.code": {
+    "A": "10828004",
+    "B": "260385009"
+  },
+  "outcome.coding.0.display": {
+    "B": "Negative"
+  },
+  "outcome.text": {
+    "A": "Positive"
+  },
+  "followUp.0.coding.0.system": {
+    "A": "http://cdr.aacahb.gov.et/specimen-sent",
+    "B": "http://snomed.info/sct"
+  },
+  "followUp.0.coding.0.code": {
+    "A": "no",
+    "B": "261665006"
+  },
+  "followUp.0.coding.0.display": {
+    "B": "Unknown"
+  },
+  "followUp.0.text": {
+    "A": "Specimen not sent to reference laboratory for testing"
+  }
+}
+⚠️ Procedure [object Object] differs:
+{
+  "extension": {
+    "A": [
+      {
+        "url": "http://cdr.aacahb.gov.et/outcome-reason",
+        "valueString": "-1"
+      }
+    ]
+  },
+  "category.coding.0.code": {
+    "A": "386053000",
+    "B": "20135006"
+  },
+  "category.coding.0.display": {
+    "B": "Screening procedure"
+  },
+  "category.text": {
+    "A": "Assessment"
+  },
+  "code.text": {
+    "A": "Eligible for TPT"
+  },
+  "code.coding": {
+    "B": [
+      {
+        "system": "http://snomed.info/sct",
+        "code": "171126009",
+        "display": "Tuberculosis screening"
+      }
+    ]
+  },
+  "encounter.reference": {
+    "A": "Encounter/4e63e3506311475f891ecc883c1d8eef",
+    "B": "Encounter/9d2078d174174d578e54aa52e389ae12"
+  },
+  "outcome.text": {
+    "A": "Yes"
+  },
+  "outcome.coding": {
+    "B": [
+      {
+        "system": "http://snomed.info/sct",
+        "code": "260385009",
+        "display": "Negative"
+      }
+    ]
+  },
+  "performedDateTime": {
+    "B": "2022-08-08T00:00:00+03:00"
+  },
+  "followUp": {
+    "B": [
+      {
+        "coding": [
+          {
+            "system": "http://snomed.info/sct",
+            "code": "261665006",
+            "display": "Unknown"
+          }
+        ]
+      }
+    ]
+  }
+}
+❌ DiagnosticReport [object Object] missing on Server B
+⚠️ QuestionnaireResponse ARTEligibility differs:
+{
+  "encounter.reference": {
+    "A": "Encounter/4e63e3506311475f891ecc883c1d8eef",
+    "B": "Encounter/9d2078d174174d578e54aa52e389ae12"
+  },
+  "item.1.linkId": {
+    "A": "eligbility",
+    "B": "eligiblity"
+  },
+  "item.1.item.0.answer.0.item": {
+    "A": [
+      {
+        "linkId": "eligbility.eligbile.why",
+        "text": "Why Eligible"
+      }
+    ]
+  }
+}
+⚠️ QuestionnaireResponse PregnancyStatus differs:
+{
+  "encounter.reference": {
+    "A": "Encounter/4e63e3506311475f891ecc883c1d8eef",
+    "B": "Encounter/9d2078d174174d578e54aa52e389ae12"
+  },
+  "item.0.answer.0.item.0.answer": {
+    "B": [
+      {
+        "valueBoolean": false
+      }
+    ]
+  },
+  "item.0.answer.0.item.1": {
+    "B": {
+      "linkId": "pregnant.referred-to-pmtct",
+      "text": "Referred to PMTCT"
+    }
+  }
+}
+Comparing Encounter 390906007|2022-05-25|2022-05-25 with Server B...
+⚠️ Observation [object Object] differs:
+{
+  "encounter.reference": {
+    "A": "Encounter/3e9dbaa60a4b47c9925cdb23c5be8b83",
+    "B": "Encounter/0e4054cfc40f4660bf1982726bfe89d0"
+  }
+}
+⚠️ Observation unknown differs:
+{
+  "partOf.0.reference": {
+    "A": "MedicationDispense/c8b7d6a58a8547b4be0fe964f8141d95",
+    "B": "MedicationDispense/584280426c9143fe898236849bbcf211"
+  },
+  "encounter.reference": {
+    "A": "Encounter/3e9dbaa60a4b47c9925cdb23c5be8b83",
+    "B": "Encounter/0e4054cfc40f4660bf1982726bfe89d0"
+  }
+}
+⚠️ Observation [object Object] differs:
+{
+  "category.0.coding.0.code": {
+    "A": "vital-signs",
+    "B": "social-history"
+  },
+  "category.0.coding.0.display": {
+    "A": "Vital Signs",
+    "B": "Social History"
+  },
+  "category.0.text": {
+    "A": "Vital Signs",
+    "B": "Social History"
+  },
+  "code.coding.0.system": {
+    "A": "http://loinc.org",
+    "B": "http://snomed.info/sct"
+  },
+  "code.coding.0.code": {
+    "A": "29463-7",
+    "B": "87276001"
+  },
+  "code.coding.0.display": {
+    "A": "Body weight",
+    "B": "Nutritional status"
+  },
+  "code.text": {
+    "A": "Weight",
+    "B": "Nutritional status"
+  },
+  "encounter.reference": {
+    "A": "Encounter/3e9dbaa60a4b47c9925cdb23c5be8b83",
+    "B": "Encounter/0e4054cfc40f4660bf1982726bfe89d0"
+  },
+  "valueQuantity": {
+    "A": {
+      "value": 46,
+      "unit": "kilogram",
+      "system": "http://unitsofmeasure.org",
+      "code": "kilogram"
+    }
+  },
+  "valueCodeableConcept": {
+    "B": {
+      "coding": [
+        {
+          "system": "http://snomed.info/sct",
+          "code": "414915002",
+          "display": "Obese"
+        }
+      ],
+      "text": "Obese"
+    }
+  }
+}
+⚠️ Procedure [object Object] differs:
+{
+  "category.coding.0.code": {
+    "A": "20135006",
+    "B": "386053000"
+  },
+  "category.coding.0.display": {
+    "B": "Assessment"
+  },
+  "category.text": {
+    "A": "Screening procedure"
+  },
+  "code.coding": {
+    "A": [
+      {
+        "system": "http://snomed.info/sct",
+        "code": "171126009"
+      }
+    ]
+  },
+  "code.text": {
+    "A": "Tuberculosis screening",
+    "B": "Eligible for TPT"
+  },
+  "encounter.reference": {
+    "A": "Encounter/3e9dbaa60a4b47c9925cdb23c5be8b83",
+    "B": "Encounter/0e4054cfc40f4660bf1982726bfe89d0"
+  },
+  "performedDateTime": {
+    "A": "2022-05-25"
+  },
+  "outcome.coding": {
+    "A": [
+      {
+        "system": "http://snomed.info/sct",
+        "code": "10828004"
+      }
+    ]
+  },
+  "outcome.text": {
+    "A": "Positive",
+    "B": "Yes"
+  },
+  "followUp": {
+    "A": [
+      {
+        "coding": [
+          {
+            "system": "http://cdr.aacahb.gov.et/specimen-sent",
+            "code": "no"
+          }
+        ],
+        "text": "Specimen not sent to reference laboratory for testing"
+      }
+    ]
+  }
+}
+⚠️ Procedure [object Object] differs:
+{
+  "extension": {
+    "A": [
+      {
+        "url": "http://cdr.aacahb.gov.et/outcome-reason",
+        "valueString": "-1"
+      }
+    ]
+  },
+  "category.coding.0.display": {
+    "B": "Assessment"
+  },
+  "category.text": {
+    "A": "Assessment"
+  },
+  "encounter.reference": {
+    "A": "Encounter/3e9dbaa60a4b47c9925cdb23c5be8b83",
+    "B": "Encounter/0e4054cfc40f4660bf1982726bfe89d0"
+  }
+}
+⚠️ QuestionnaireResponse PregnancyStatus differs:
+{
+  "encounter.reference": {
+    "A": "Encounter/3e9dbaa60a4b47c9925cdb23c5be8b83",
+    "B": "Encounter/0e4054cfc40f4660bf1982726bfe89d0"
+  },
+  "item.0.answer.0.item.0.answer": {
+    "B": [
+      {
+        "valueBoolean": false
+      }
+    ]
+  },
+  "item.0.answer.0.item.1": {
+    "B": {
+      "linkId": "pregnant.referred-to-pmtct",
+      "text": "Referred to PMTCT"
+    }
+  }
+}
+⚠️ QuestionnaireResponse ARTEligibility differs:
+{
+  "encounter.reference": {
+    "A": "Encounter/3e9dbaa60a4b47c9925cdb23c5be8b83",
+    "B": "Encounter/0e4054cfc40f4660bf1982726bfe89d0"
+  },
+  "item.1.linkId": {
+    "A": "eligbility",
+    "B": "eligiblity"
+  },
+  "item.1.item.0.answer.0.item": {
+    "A": [
+      {
+        "linkId": "eligbility.eligbile.why",
+        "text": "Why Eligible"
+      }
+    ]
+  }
+}
+Comparing Encounter 390906007|2022-11-30|2022-11-30 with Server B...
+⚠️ Observation unknown differs:
+{
+  "partOf.0.reference": {
+    "A": "MedicationDispense/43eabbb9af4a48b1988fa55f9b4fc559",
+    "B": "MedicationDispense/540d12bd5bf64befbe3d9209c5546a28"
+  },
+  "encounter.reference": {
+    "A": "Encounter/b35e16db522a4697bf8b0a56bd1e3f18",
+    "B": "Encounter/6582beca64c84f6b8b658ccb328aecdf"
+  }
+}
+⚠️ Observation [object Object] differs:
+{
+  "encounter.reference": {
+    "A": "Encounter/b35e16db522a4697bf8b0a56bd1e3f18",
+    "B": "Encounter/6582beca64c84f6b8b658ccb328aecdf"
+  },
+  "valueQuantity.system": {
+    "A": "http://unitsofmeasure.org"
+  },
+  "valueQuantity.code": {
+    "A": "kilogram"
+  }
+}
+⚠️ Observation [object Object] differs:
+{
+  "category.0.coding.0.code": {
+    "A": "social-history",
+    "B": "vital-signs"
+  },
+  "category.0.coding.0.display": {
+    "A": "Social History",
+    "B": "Vital Signs"
+  },
+  "category.0.text": {
+    "A": "Social History",
+    "B": "Vital Signs"
+  },
+  "code.coding.0.system": {
+    "A": "http://snomed.info/sct",
+    "B": "http://loinc.org"
+  },
+  "code.coding.0.code": {
+    "A": "87276001",
+    "B": "29463-7"
+  },
+  "code.coding.0.display": {
+    "A": "Nutritional status",
+    "B": "Body weight"
+  },
+  "code.text": {
+    "A": "Nutritional status",
+    "B": "Weight"
+  },
+  "encounter.reference": {
+    "A": "Encounter/b35e16db522a4697bf8b0a56bd1e3f18",
+    "B": "Encounter/6582beca64c84f6b8b658ccb328aecdf"
+  },
+  "valueCodeableConcept": {
+    "A": {
+      "coding": [
+        {
+          "system": "http://snomed.info/sct",
+          "code": "414915002",
+          "display": "Obese"
+        }
+      ],
+      "text": "Obese"
+    }
+  },
+  "valueQuantity": {
+    "B": {
+      "value": 50,
+      "unit": "kilogram"
+    }
+  }
+}
+⚠️ Observation [object Object] differs:
+{
+  "category.0.coding.0.code": {
+    "A": "laboratory",
+    "B": "vital-signs"
+  },
+  "category.0.coding.0.display": {
+    "B": "Vital Signs"
+  },
+  "category.0.text": {
+    "A": "Laboratory",
+    "B": "Vital Signs"
+  },
+  "code.coding.0.system": {
+    "A": "http://snomed.info/sct",
+    "B": "http://loinc.org"
+  },
+  "code.coding.0.code": {
+    "A": "315124004",
+    "B": "29463-7"
+  },
+  "code.coding.0.display": {
+    "A": "Human immunodeficiency virus viral load",
+    "B": "Body weight"
+  },
+  "code.text": {
+    "A": "Viral load count",
+    "B": "Weight"
+  },
+  "encounter.reference": {
+    "A": "Encounter/b35e16db522a4697bf8b0a56bd1e3f18",
+    "B": "Encounter/6582beca64c84f6b8b658ccb328aecdf"
+  },
+  "valueQuantity": {
+    "B": {
+      "value": 50,
+      "unit": "kilogram"
+    }
+  }
+}
+⚠️ Observation [object Object] differs:
+{
+  "category.0.coding.0.code": {
+    "A": "laboratory",
+    "B": "vital-signs"
+  },
+  "category.0.coding.0.display": {
+    "A": "Laboratory",
+    "B": "Vital Signs"
+  },
+  "category.0.text": {
+    "A": "Laboratory",
+    "B": "Vital Signs"
+  },
+  "code.coding.0.code": {
+    "A": "54038-5",
+    "B": "29463-7"
+  },
+  "code.coding.0.display": {
+    "B": "Body weight"
+  },
+  "code.text": {
+    "A": "cervical cancer screening tests",
+    "B": "Weight"
+  },
+  "encounter.reference": {
+    "A": "Encounter/b35e16db522a4697bf8b0a56bd1e3f18",
+    "B": "Encounter/6582beca64c84f6b8b658ccb328aecdf"
+  },
+  "valueQuantity": {
+    "B": {
+      "value": 50,
+      "unit": "kilogram"
+    }
+  }
+}
+⚠️ Procedure [object Object] differs:
+{
+  "category.coding.0.display": {
+    "B": "Counselling"
+  },
+  "category.text": {
+    "A": "Counselling"
+  },
+  "code.coding.0.display": {
+    "B": "Counseled for Cervical Cancer Screening"
+  },
+  "code.text": {
+    "A": "Counseled for Cervical Cancer Screening"
+  },
+  "encounter.reference": {
+    "A": "Encounter/b35e16db522a4697bf8b0a56bd1e3f18",
+    "B": "Encounter/6582beca64c84f6b8b658ccb328aecdf"
+  }
+}
+⚠️ Procedure [object Object] differs:
+{
+  "extension": {
+    "A": [
+      {
+        "url": "http://cdr.aacahb.gov.et/outcome-reason",
+        "valueString": "-1"
+      }
+    ]
+  },
+  "category.coding.0.code": {
+    "A": "386053000",
+    "B": "409063005"
+  },
+  "category.coding.0.display": {
+    "B": "Counselling"
+  },
+  "category.text": {
+    "A": "Assessment"
+  },
+  "code.text": {
+    "A": "Eligible for TPT"
+  },
+  "code.coding": {
+    "B": [
+      {
+        "system": "http://cdr.aacahb.gov.et/cc-counselling",
+        "code": "cc-screening-counseled",
+        "display": "Counseled for Cervical Cancer Screening"
+      }
+    ]
+  },
+  "encounter.reference": {
+    "A": "Encounter/b35e16db522a4697bf8b0a56bd1e3f18",
+    "B": "Encounter/6582beca64c84f6b8b658ccb328aecdf"
+  },
+  "outcome.text": {
+    "A": "Yes",
+    "B": "Didnt accept cervical cancer screening"
+  },
+  "outcome.coding": {
+    "B": [
+      {
+        "system": "http://cdr.aacahb.gov.et/cervical-cancer-accepted",
+        "code": "no",
+        "display": "Didnt accept cervical cancer screening"
+      }
+    ]
+  }
+}
+⚠️ Procedure [object Object] differs:
+{
+  "category.coding.0.code": {
+    "A": "108252007",
+    "B": "409063005"
+  },
+  "category.coding.0.display": {
+    "B": "Counselling"
+  },
+  "category.text": {
+    "A": "Laboratory procedure"
+  },
+  "code.coding.0.system": {
+    "A": "http://snomed.info/sct",
+    "B": "http://cdr.aacahb.gov.et/cc-counselling"
+  },
+  "code.coding.0.code": {
+    "A": "315124004",
+    "B": "cc-screening-counseled"
+  },
+  "code.coding.0.display": {
+    "A": "Human immunodeficiency virus viral load",
+    "B": "Counseled for Cervical Cancer Screening"
+  },
+  "code.text": {
+    "A": "viral load"
+  },
+  "encounter.reference": {
+    "A": "Encounter/b35e16db522a4697bf8b0a56bd1e3f18",
+    "B": "Encounter/6582beca64c84f6b8b658ccb328aecdf"
+  },
+  "outcome": {
+    "B": {
+      "coding": [
+        {
+          "system": "http://cdr.aacahb.gov.et/cervical-cancer-accepted",
+          "code": "no",
+          "display": "Didnt accept cervical cancer screening"
+        }
+      ],
+      "text": "Didnt accept cervical cancer screening"
+    }
+  }
+}
+⚠️ Procedure [object Object] differs:
+{
+  "category.coding.0.code": {
+    "A": "20135006",
+    "B": "409063005"
+  },
+  "category.coding.0.display": {
+    "B": "Counselling"
+  },
+  "category.text": {
+    "A": "Screening procedure"
+  },
+  "code.coding.0.system": {
+    "A": "http://snomed.info/sct",
+    "B": "http://cdr.aacahb.gov.et/cc-counselling"
+  },
+  "code.coding.0.code": {
+    "A": "171126009",
+    "B": "cc-screening-counseled"
+  },
+  "code.coding.0.display": {
+    "B": "Counseled for Cervical Cancer Screening"
+  },
+  "code.text": {
+    "A": "Tuberculosis screening"
+  },
+  "encounter.reference": {
+    "A": "Encounter/b35e16db522a4697bf8b0a56bd1e3f18",
+    "B": "Encounter/6582beca64c84f6b8b658ccb328aecdf"
+  },
+  "performedDateTime": {
+    "A": "2022-11-30"
+  },
+  "outcome.coding.0.system": {
+    "A": "http://snomed.info/sct",
+    "B": "http://cdr.aacahb.gov.et/cervical-cancer-accepted"
+  },
+  "outcome.coding.0.code": {
+    "A": "10828004",
+    "B": "no"
+  },
+  "outcome.coding.0.display": {
+    "B": "Didnt accept cervical cancer screening"
+  },
+  "outcome.text": {
+    "A": "Positive",
+    "B": "Didnt accept cervical cancer screening"
+  },
+  "followUp": {
+    "A": [
+      {
+        "coding": [
+          {
+            "system": "http://cdr.aacahb.gov.et/specimen-sent",
+            "code": "no"
+          }
+        ],
+        "text": "Specimen not sent to reference laboratory for testing"
+      }
+    ]
+  }
+}
+⚠️ Procedure [object Object] differs:
+{
+  "status": {
+    "A": "not-done",
+    "B": "completed"
+  },
+  "category.coding.0.code": {
+    "A": "20135006",
+    "B": "409063005"
+  },
+  "category.coding.0.display": {
+    "B": "Counselling"
+  },
+  "category.text": {
+    "A": "Screening"
+  },
+  "code.coding.0.system": {
+    "A": "http://snomed.info/sct",
+    "B": "http://cdr.aacahb.gov.et/cc-counselling"
+  },
+  "code.coding.0.code": {
+    "A": "243877001",
+    "B": "cc-screening-counseled"
+  },
+  "code.coding.0.display": {
+    "A": "Cancer cervix screening status",
+    "B": "Counseled for Cervical Cancer Screening"
+  },
+  "code.text": {
+    "A": "Cervical cancer screening"
+  },
+  "encounter.reference": {
+    "A": "Encounter/b35e16db522a4697bf8b0a56bd1e3f18",
+    "B": "Encounter/6582beca64c84f6b8b658ccb328aecdf"
+  },
+  "performedDateTime": {
+    "A": "2022-11-30"
+  },
+  "outcome": {
+    "B": {
+      "coding": [
+        {
+          "system": "http://cdr.aacahb.gov.et/cervical-cancer-accepted",
+          "code": "no",
+          "display": "Didnt accept cervical cancer screening"
+        }
+      ],
+      "text": "Didnt accept cervical cancer screening"
+    }
+  }
+}
+❌ CarePlan [object Object] missing on Server B
+⚠️ QuestionnaireResponse ARTEligibility differs:
+{
+  "encounter.reference": {
+    "A": "Encounter/b35e16db522a4697bf8b0a56bd1e3f18",
+    "B": "Encounter/6582beca64c84f6b8b658ccb328aecdf"
+  },
+  "item.1.linkId": {
+    "A": "eligbility",
+    "B": "eligiblity"
+  },
+  "item.1.item.0.answer.0.item": {
+    "A": [
+      {
+        "linkId": "eligbility.eligbile.why",
+        "text": "Why Eligible"
+      }
+    ]
+  }
+}
+⚠️ QuestionnaireResponse PregnancyStatus differs:
+{
+  "encounter.reference": {
+    "A": "Encounter/b35e16db522a4697bf8b0a56bd1e3f18",
+    "B": "Encounter/6582beca64c84f6b8b658ccb328aecdf"
+  },
+  "item.0.answer.0.item.1": {
+    "B": {
+      "linkId": "pregnant.referred-to-pmtct",
+      "text": "Referred to PMTCT"
+    }
+  }
+}
+=== Comparing resources for Patient/2accca6c90584d83968c89b6b147f9ff ===
+Comparing Encounter 390906007|2023-05-15|2023-05-15 with Server B...
+❌ Encounter 390906007|2023-05-15|2023-05-15 missing on Server B
+Comparing Encounter 390906007|2023-03-05|2023-03-05 with Server B...
+❌ Encounter 390906007|2023-03-05|2023-03-05 missing on Server B
+Comparing Encounter 390906007|2022-08-08|2022-08-08 with Server B...
+❌ Encounter 390906007|2022-08-08|2022-08-08 missing on Server B
+Comparing Encounter 390906007|2022-05-25|2022-05-25 with Server B...
+❌ Encounter 390906007|2022-05-25|2022-05-25 missing on Server B
+Comparing Encounter 390906007|2022-11-30|2022-11-30 with Server B...
+❌ Encounter 390906007|2022-11-30|2022-11-30 missing on Server B

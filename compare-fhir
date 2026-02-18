@@ -1,0 +1,124 @@
+// compare-patients.js
+import axios from "axios";
+import _ from "lodash";
+import fs from "fs";
+
+// -----------------------------
+// Strip metadata + identifiers
+// -----------------------------
+function stripMetadata(resource) {
+  if (!resource) return null;
+  const cloned = _.cloneDeep(resource);
+  delete cloned.meta;
+  delete cloned.text;
+  delete cloned.contained;
+  delete cloned.identifier;
+  return cloned;
+}
+
+// -----------------------------
+// Recursive deep diff
+// -----------------------------
+function deepDiff(obj1, obj2, path = "") {
+  let changes = {};
+  const keys = new Set([...Object.keys(obj1 || {}), ...Object.keys(obj2 || {})]);
+  for (const key of keys) {
+    const fullPath = path ? `${path}.${key}` : key;
+    if (_.isEqual(obj1?.[key], obj2?.[key])) continue;
+    if (_.isObject(obj1?.[key]) && _.isObject(obj2?.[key])) {
+      Object.assign(changes, deepDiff(obj1[key], obj2[key], fullPath));
+    } else {
+      changes[fullPath] = { A: obj1?.[key], B: obj2?.[key] };
+    }
+  }
+  return changes;
+}
+
+// -----------------------------
+// Fetch patients from Server A using offset + count
+// -----------------------------
+async function fetchPatientsFromServerA(baseUrl, offset, count, auth = null, orgId = null) {
+  let url = `${baseUrl}/Patient?_count=${count}&_getpagesoffset=${offset}&_sort=_lastUpdated`;
+  if (orgId) url += `&organization=${orgId}`;
+
+  const options = {};
+  if (auth) options.auth = { username: auth.username, password: auth.password };
+  const response = await axios.get(url, options);
+  return (response.data.entry || []).map(e => e.resource);
+}
+
+// -----------------------------
+// Fetch single patient from Server B
+// -----------------------------
+async function fetchPatientFromServerB(server, patientId) {
+  try {
+    const url = `${server.baseUrl}/Patient/${patientId}`;
+    const options = {};
+    if (server.auth) options.auth = server.auth;
+    const resp = await axios.get(url, options);
+    return resp.data;
+  } catch (err) {
+    if (err.response?.status === 404) return null;
+    throw err;
+  }
+}
+
+// -----------------------------
+// Compare patients
+// -----------------------------
+async function comparePatients(serverA, serverB, offset, pageSize, outputFile, orgId = null) {
+  const results = [];
+
+  const patientsA = await fetchPatientsFromServerA(serverA.baseUrl, offset, pageSize, serverA.auth, orgId);
+  if (patientsA.length === 0) {
+    console.log("No patients found in this page.");
+    return;
+  }
+
+  for (const patient of patientsA) {
+    const patientId = patient.id;
+    results.push(`=== Comparing Patient/${patientId} ===`);
+
+    // Fetch patient from Server B
+    const patientB = await fetchPatientFromServerB(serverB, patientId);
+    if (!patientB) {
+      results.push(`❌ Patient/${patientId} missing on Server B`);
+      continue;
+    }
+
+    // Compare stripped objects
+    const strippedA = stripMetadata(patient);
+    const strippedB = stripMetadata(patientB);
+
+    if (_.isEqual(strippedA, strippedB)) {
+      results.push(`✅ Patients are identical`);
+    } else {
+      results.push(`⚠️ Patients differ. Differences:`);
+      results.push(JSON.stringify(deepDiff(strippedA, strippedB), null, 2));
+    }
+  }
+
+  fs.appendFileSync(outputFile, results.join("\n") + "\n", "utf8");
+  console.log(`✅ Finished comparing page (offset=${offset}, pageSize=${pageSize})`);
+}
+
+// -----------------------------
+// CLI
+// -----------------------------
+const args = process.argv.slice(2);
+if (args.length < 7) {
+  console.error("Usage:");
+  console.error("  node compare-patients.js <serverAUrl> <username> <password> <serverBUrl> <outputFile> <offset> <pageSize> [orgId]");
+  process.exit(1);
+}
+
+const [serverAUrl, username, password, serverBUrl, outputFile, offsetArg, pageSizeArg, orgId] = args;
+const offset = parseInt(offsetArg, 10);
+const pageSize = parseInt(pageSizeArg, 10);
+
+const serverA = { baseUrl: serverAUrl, auth: { username, password } };
+const serverB = { baseUrl: serverBUrl, auth: null }; // adjust if Server B needs auth
+
+(async () => {
+  await comparePatients(serverA, serverB, offset, pageSize, outputFile, orgId);
+})();

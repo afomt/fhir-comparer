@@ -1,0 +1,8 @@
+=== Comparing resource summary for Patient/2accca6c90584d83968c89b6b147f9ff ===
+✅ Patient: 1 resources match on both servers
+⚠️ Procedure: Server A has 5, Server B has 4
+⚠️ Observation: Server A has 7, Server B has 3
+⚠️ MedicationStatement: Server A has 2, Server B has 7
+⚠️ MedicationDispense: Server A has 1, Server B has 0
+⚠️ Encounter: Server A has 3, Server B has 2
+⚠️ QuestionnaireResponse: Server A has 1, Server B has 3

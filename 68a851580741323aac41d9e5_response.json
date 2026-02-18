@@ -1,0 +1,863 @@
+{
+  "resourceType": "Bundle",
+  "id": "957f4b24-3e72-4e68-9cbf-87f98c9dd525",
+  "meta": {
+    "lastUpdated": "2025-08-22T11:15:36.955+00:00"
+  },
+  "type": "searchset",
+  "link": [ {
+    "relation": "self",
+    "url": "http://hapi-fhir:8080/fhir/Patient/2accca6c90584d83968c89b6b147f9ff/$everything"
+  }, {
+    "relation": "next",
+    "url": "http://hapi-fhir:8080/fhir?_getpages=957f4b24-3e72-4e68-9cbf-87f98c9dd525&_getpagesoffset=20&_count=20&_pretty=true&_bundletype=searchset"
+  } ],
+  "entry": [ {
+    "fullUrl": "http://hapi-fhir:8080/fhir/Patient/2accca6c90584d83968c89b6b147f9ff",
+    "resource": {
+      "resourceType": "Patient",
+      "id": "2accca6c90584d83968c89b6b147f9ff",
+      "meta": {
+        "versionId": "1",
+        "lastUpdated": "2024-06-19T15:01:33.405+00:00",
+        "source": "#ygMjsUYmPzZyzbHt"
+      },
+      "extension": [ {
+        "url": "http://hl7.org/fhir/StructureDefinition/patient-religion",
+        "valueCodeableConcept": {
+          "coding": [ {
+            "system": "http://terminology.hl7.org/ValueSet/v3-ReligiousAffiliation",
+            "code": "1036"
+          } ],
+          "text": "Orthodox"
+        }
+      }, {
+        "url": "http://cdr.aacahb.gov.et/EducationalLevel",
+        "valueString": "Primary"
+      } ],
+      "identifier": [ {
+        "system": "http://cdr.aacahb.gov.et/SmartCareID",
+        "value": "2accca6c90584d83968c89b6b147f9ff"
+      }, {
+        "system": "http://cdr.aacahb.gov.et/MRN",
+        "value": "81094"
+      }, {
+        "system": "http://cdr.aacahb.gov.et/UAN",
+        "value": "14/09/118/00376"
+      } ],
+      "gender": "female",
+      "birthDate": "1998-03-10",
+      "address": [ {
+        "city": "Yeka",
+        "district": "Yeka Woreda 6",
+        "state": "Addis Ababa"
+      } ],
+      "managingOrganization": {
+        "reference": "Organization/581881c6f8b94bb9acc7ec42be889849"
+      }
+    },
+    "search": {
+      "mode": "match"
+    }
+  }, {
+    "fullUrl": "http://hapi-fhir:8080/fhir/Procedure/053f5ece4a264867809379f864e72285",
+    "resource": {
+      "resourceType": "Procedure",
+      "id": "053f5ece4a264867809379f864e72285",
+      "meta": {
+        "versionId": "1",
+        "lastUpdated": "2024-06-19T21:00:03.383+00:00",
+        "source": "#rWijQqtPYj1iVH6K"
+      },
+      "status": "completed",
+      "category": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "409063005"
+        } ],
+        "text": "Counselling"
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://cdr.aacahb.gov.et/cc-counselling",
+          "code": "cc-screening-counseled"
+        } ],
+        "text": "Counseled for Cervical Cancer Screening"
+      },
+      "subject": {
+        "reference": "Patient/2accca6c90584d83968c89b6b147f9ff"
+      },
+      "encounter": {
+        "reference": "Encounter/b35e16db522a4697bf8b0a56bd1e3f18"
+      },
+      "outcome": {
+        "coding": [ {
+          "system": "http://cdr.aacahb.gov.et/cervical-cancer-accepted",
+          "code": "no",
+          "display": "Didnt accept cervical cancer screening"
+        } ],
+        "text": "Didnt accept cervical cancer screening"
+      }
+    },
+    "search": {
+      "mode": "match"
+    }
+  }, {
+    "fullUrl": "http://hapi-fhir:8080/fhir/Observation/4bb2bd6ecb914fb48a35a8d498be4299",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "4bb2bd6ecb914fb48a35a8d498be4299",
+      "meta": {
+        "versionId": "1",
+        "lastUpdated": "2024-06-20T12:48:31.676+00:00",
+        "source": "#CJngg9GhKvNpFNSx"
+      },
+      "partOf": [ {
+        "reference": "MedicationDispense/c8b7d6a58a8547b4be0fe964f8141d95"
+      } ],
+      "status": "final",
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "418633004",
+          "display": "Medication adherence"
+        } ],
+        "text": "Medication adherence"
+      },
+      "subject": {
+        "reference": "Patient/2accca6c90584d83968c89b6b147f9ff"
+      },
+      "encounter": {
+        "reference": "Encounter/3e9dbaa60a4b47c9925cdb23c5be8b83"
+      },
+      "valueCodeableConcept": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "135815002",
+          "display": "General health good"
+        } ],
+        "text": "Good"
+      }
+    },
+    "search": {
+      "mode": "match"
+    }
+  }, {
+    "fullUrl": "http://hapi-fhir:8080/fhir/Observation/4b9d585fbb9349cc9783a1e8449ae0fb",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "4b9d585fbb9349cc9783a1e8449ae0fb",
+      "meta": {
+        "versionId": "1",
+        "lastUpdated": "2024-06-20T12:26:24.765+00:00",
+        "source": "#FUf1ALQ4WaDucn7o"
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "vital-signs",
+          "display": "Vital Signs"
+        } ],
+        "text": "Vital Signs"
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "29463-7",
+          "display": "Body weight"
+        } ],
+        "text": "Weight"
+      },
+      "subject": {
+        "reference": "Patient/2accca6c90584d83968c89b6b147f9ff"
+      },
+      "encounter": {
+        "reference": "Encounter/b35e16db522a4697bf8b0a56bd1e3f18"
+      },
+      "valueQuantity": {
+        "value": 50,
+        "unit": "kilogram",
+        "system": "http://unitsofmeasure.org",
+        "code": "kilogram"
+      }
+    },
+    "search": {
+      "mode": "match"
+    }
+  }, {
+    "fullUrl": "http://hapi-fhir:8080/fhir/Procedure/8de75e7ca0ea48e09069cd44cdf1528c",
+    "resource": {
+      "resourceType": "Procedure",
+      "id": "8de75e7ca0ea48e09069cd44cdf1528c",
+      "meta": {
+        "versionId": "1",
+        "lastUpdated": "2024-06-19T21:01:35.616+00:00",
+        "source": "#v20nRrzG6ddxSgTE"
+      },
+      "extension": [ {
+        "url": "http://hl7.org/fhir/StructureDefinition/procedure-method",
+        "valueString": "Routine"
+      } ],
+      "status": "completed",
+      "category": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "108252007"
+        } ],
+        "text": "Laboratory procedure"
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "315124004",
+          "display": "Human immunodeficiency virus viral load"
+        } ],
+        "text": "viral load"
+      },
+      "subject": {
+        "reference": "Patient/2accca6c90584d83968c89b6b147f9ff"
+      },
+      "encounter": {
+        "reference": "Encounter/4e63e3506311475f891ecc883c1d8eef"
+      },
+      "reasonCode": [ {
+        "text": "2nd VL at 12 month post ART"
+      } ],
+      "report": [ {
+        "reference": "DiagnosticReport/ec5b195da1e645ec8acaa888763aaa85"
+      } ]
+    },
+    "search": {
+      "mode": "match"
+    }
+  }, {
+    "fullUrl": "http://hapi-fhir:8080/fhir/MedicationStatement/ebdc99cff469479e89c6145d9f8d7085",
+    "resource": {
+      "resourceType": "MedicationStatement",
+      "id": "ebdc99cff469479e89c6145d9f8d7085",
+      "meta": {
+        "versionId": "1",
+        "lastUpdated": "2024-06-21T00:10:07.382+00:00",
+        "source": "#IviVtZDVkler1HJE"
+      },
+      "status": "active",
+      "subject": {
+        "reference": "Patient/2accca6c90584d83968c89b6b147f9ff"
+      },
+      "context": {
+        "reference": "Encounter/0d82cfc5c8df450f8477e9551f83688c"
+      },
+      "effectivePeriod": {
+        "start": "2022-05-25"
+      },
+      "reasonCode": [ {
+        "coding": [ {
+          "system": "http://cdr.aacahb.gov.et/arv-therapy",
+          "code": "arv-treatment"
+        } ],
+        "text": "ARV Treatment"
+      } ]
+    },
+    "search": {
+      "mode": "match"
+    }
+  }, {
+    "fullUrl": "http://hapi-fhir:8080/fhir/MedicationDispense/f7beb0f6ba5641489bf5a1e1aba9fb0d",
+    "resource": {
+      "resourceType": "MedicationDispense",
+      "id": "f7beb0f6ba5641489bf5a1e1aba9fb0d",
+      "meta": {
+        "versionId": "1",
+        "lastUpdated": "2024-06-20T19:41:36.782+00:00",
+        "source": "#7tprH7h3frsO8G0n"
+      },
+      "extension": [ {
+        "url": "http://cdr.aacahb.gov.et/dose-end-date",
+        "valueDateTime": "2022-12-05"
+      } ],
+      "status": "completed",
+      "statusReasonCodeableConcept": {
+        "coding": [ {
+          "system": "http://cdr.aacahb.gov.et/medication-dispense/status-reason",
+          "code": "alive-on-art"
+        } ],
+        "text": "Alive On ART"
+      },
+      "medicationCodeableConcept": {
+        "coding": [ {
+          "system": "http://cdr.aacahb.gov.et/hiv-regimen-codes",
+          "code": "1j",
+          "display": "TDF + 3TC + DTG"
+        } ],
+        "text": "1j (TDF+3TC+DTG)"
+      },
+      "subject": {
+        "reference": "Patient/2accca6c90584d83968c89b6b147f9ff"
+      },
+      "context": {
+        "reference": "Encounter/4e63e3506311475f891ecc883c1d8eef"
+      },
+      "quantity": {
+        "value": 90,
+        "unit": "Tablet",
+        "system": "http://unitsofmeasure.org",
+        "code": "Tablet"
+      },
+      "daysSupply": {
+        "value": 90,
+        "unit": "days",
+        "system": "http://unitsofmeasure.org",
+        "code": "days"
+      }
+    },
+    "search": {
+      "mode": "match"
+    }
+  }, {
+    "fullUrl": "http://hapi-fhir:8080/fhir/Encounter/3e9dbaa60a4b47c9925cdb23c5be8b83",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "3e9dbaa60a4b47c9925cdb23c5be8b83",
+      "meta": {
+        "versionId": "1",
+        "lastUpdated": "2024-06-19T17:27:00.011+00:00",
+        "source": "#EiWrOskzpmNVhz5Y"
+      },
+      "extension": [ {
+        "url": "http://cdr.aacahb.gov.et/next-visit",
+        "valueDateTime": "2022-08-20"
+      }, {
+        "url": "http://cdr.aacahb.gov.et/visit-type",
+        "valueString": "Scheduled"
+      } ],
+      "identifier": [ {
+        "system": "http://cdr.aacahb.gov.et/Encounter",
+        "value": "48137"
+      } ],
+      "status": "finished",
+      "type": [ {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "390906007"
+        } ],
+        "text": "Follow-up encounter"
+      } ],
+      "serviceType": {
+        "coding": [ {
+          "system": "http://cdr.aacahb.gov.et/arv-therapy",
+          "code": "arv-treatment"
+        } ],
+        "text": "ARV Treatment"
+      },
+      "subject": {
+        "reference": "Patient/2accca6c90584d83968c89b6b147f9ff"
+      },
+      "period": {
+        "start": "2022-05-25",
+        "end": "2022-05-25"
+      }
+    },
+    "search": {
+      "mode": "match"
+    }
+  }, {
+    "fullUrl": "http://hapi-fhir:8080/fhir/Observation/334a46dda092404cb9c0eff9f0675ca2",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "334a46dda092404cb9c0eff9f0675ca2",
+      "meta": {
+        "versionId": "1",
+        "lastUpdated": "2024-06-20T12:48:31.675+00:00",
+        "source": "#GBQEtvrnbyrXRM0K"
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory"
+        } ],
+        "text": "Laboratory"
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "315124004",
+          "display": "Human immunodeficiency virus viral load"
+        } ],
+        "text": "Viral load count"
+      },
+      "subject": {
+        "reference": "Patient/2accca6c90584d83968c89b6b147f9ff"
+      },
+      "encounter": {
+        "reference": "Encounter/4e63e3506311475f891ecc883c1d8eef"
+      }
+    },
+    "search": {
+      "mode": "match"
+    }
+  }, {
+    "fullUrl": "http://hapi-fhir:8080/fhir/Observation/b7350bc507f7421f9670d2a63ca399fc",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "b7350bc507f7421f9670d2a63ca399fc",
+      "meta": {
+        "versionId": "1",
+        "lastUpdated": "2024-06-20T13:08:52.113+00:00",
+        "source": "#vzl6kC19EzNGCNev"
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "vital-signs",
+          "display": "Vital Signs"
+        } ],
+        "text": "Vital Signs"
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "29463-7",
+          "display": "Body weight"
+        } ],
+        "text": "Weight"
+      },
+      "subject": {
+        "reference": "Patient/2accca6c90584d83968c89b6b147f9ff"
+      },
+      "encounter": {
+        "reference": "Encounter/d5b9696cbe1047abbdc9291afd95c98e"
+      },
+      "valueQuantity": {
+        "value": 50,
+        "unit": "kilogram",
+        "system": "http://unitsofmeasure.org",
+        "code": "kilogram"
+      }
+    },
+    "search": {
+      "mode": "match"
+    }
+  }, {
+    "fullUrl": "http://hapi-fhir:8080/fhir/Procedure/69b3ae30f09e46698fc4e92fe2a3349f",
+    "resource": {
+      "resourceType": "Procedure",
+      "id": "69b3ae30f09e46698fc4e92fe2a3349f",
+      "meta": {
+        "versionId": "1",
+        "lastUpdated": "2024-06-19T21:01:35.630+00:00",
+        "source": "#cOSJFUcyHPd1mmSN"
+      },
+      "extension": [ {
+        "url": "http://hl7.org/fhir/StructureDefinition/procedure-method",
+        "valueString": "1st time screening"
+      } ],
+      "status": "completed",
+      "category": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "20135006"
+        } ],
+        "text": "Screening"
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "243877001",
+          "display": "Cancer cervix screening status"
+        } ],
+        "text": "Cervical cancer screening"
+      },
+      "subject": {
+        "reference": "Patient/2accca6c90584d83968c89b6b147f9ff"
+      },
+      "encounter": {
+        "reference": "Encounter/d5b9696cbe1047abbdc9291afd95c98e"
+      },
+      "performedDateTime": "2023-03-05"
+    },
+    "search": {
+      "mode": "match"
+    }
+  }, {
+    "fullUrl": "http://hapi-fhir:8080/fhir/Procedure/60b914f4580246769e32a839eadbaa86",
+    "resource": {
+      "resourceType": "Procedure",
+      "id": "60b914f4580246769e32a839eadbaa86",
+      "meta": {
+        "versionId": "1",
+        "lastUpdated": "2024-06-19T21:00:03.383+00:00",
+        "source": "#rWijQqtPYj1iVH6K"
+      },
+      "status": "completed",
+      "category": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "20135006"
+        } ],
+        "text": "Screening procedure"
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "171126009"
+        } ],
+        "text": "Tuberculosis screening"
+      },
+      "subject": {
+        "reference": "Patient/2accca6c90584d83968c89b6b147f9ff"
+      },
+      "encounter": {
+        "reference": "Encounter/b35e16db522a4697bf8b0a56bd1e3f18"
+      },
+      "performedDateTime": "2022-11-30",
+      "outcome": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "10828004"
+        } ],
+        "text": "Positive"
+      },
+      "followUp": [ {
+        "coding": [ {
+          "system": "http://cdr.aacahb.gov.et/specimen-sent",
+          "code": "no"
+        } ],
+        "text": "Specimen not sent to reference laboratory for testing"
+      } ]
+    },
+    "search": {
+      "mode": "match"
+    }
+  }, {
+    "fullUrl": "http://hapi-fhir:8080/fhir/Encounter/0d82cfc5c8df450f8477e9551f83688c",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "0d82cfc5c8df450f8477e9551f83688c",
+      "meta": {
+        "versionId": "1",
+        "lastUpdated": "2024-06-19T17:21:50.662+00:00",
+        "source": "#6W6oBuvThMWqlz0q"
+      },
+      "extension": [ {
+        "url": "http://cdr.aacahb.gov.et/visit-type",
+        "valueString": "Unscheduled"
+      } ],
+      "identifier": [ {
+        "system": "http://cdr.aacahb.gov.et/Encounter",
+        "value": "52632"
+      } ],
+      "status": "finished",
+      "type": [ {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "390906007"
+        } ],
+        "text": "Follow-up encounter"
+      } ],
+      "serviceType": {
+        "coding": [ {
+          "system": "http://cdr.aacahb.gov.et/arv-therapy",
+          "code": "arv-treatment"
+        } ],
+        "text": "ARV Treatment"
+      },
+      "subject": {
+        "reference": "Patient/2accca6c90584d83968c89b6b147f9ff"
+      },
+      "period": {
+        "start": "2023-05-15",
+        "end": "2023-05-15"
+      }
+    },
+    "search": {
+      "mode": "match"
+    }
+  }, {
+    "fullUrl": "http://hapi-fhir:8080/fhir/Encounter/4e63e3506311475f891ecc883c1d8eef",
+    "resource": {
+      "resourceType": "Encounter",
+      "id": "4e63e3506311475f891ecc883c1d8eef",
+      "meta": {
+        "versionId": "1",
+        "lastUpdated": "2024-06-19T17:27:00.012+00:00",
+        "source": "#A5F98XhfZ8FLWcdc"
+      },
+      "extension": [ {
+        "url": "http://cdr.aacahb.gov.et/next-visit",
+        "valueDateTime": "2022-11-03"
+      }, {
+        "url": "http://cdr.aacahb.gov.et/visit-type",
+        "valueString": "Scheduled"
+      } ],
+      "identifier": [ {
+        "system": "http://cdr.aacahb.gov.et/Encounter",
+        "value": "49705"
+      } ],
+      "status": "finished",
+      "type": [ {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "390906007"
+        } ],
+        "text": "Follow-up encounter"
+      } ],
+      "serviceType": {
+        "coding": [ {
+          "system": "http://cdr.aacahb.gov.et/arv-therapy",
+          "code": "arv-treatment"
+        } ],
+        "text": "ARV Treatment"
+      },
+      "subject": {
+        "reference": "Patient/2accca6c90584d83968c89b6b147f9ff"
+      },
+      "period": {
+        "start": "2022-08-08",
+        "end": "2022-08-08"
+      }
+    },
+    "search": {
+      "mode": "match"
+    }
+  }, {
+    "fullUrl": "http://hapi-fhir:8080/fhir/Observation/cba79c9d844e476d9b898fe81a58205a",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "cba79c9d844e476d9b898fe81a58205a",
+      "meta": {
+        "versionId": "1",
+        "lastUpdated": "2024-06-20T12:26:24.770+00:00",
+        "source": "#klpwSnU1zDxXDh1P"
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory"
+        } ],
+        "text": "Laboratory"
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "315124004",
+          "display": "Human immunodeficiency virus viral load"
+        } ],
+        "text": "Viral load count"
+      },
+      "subject": {
+        "reference": "Patient/2accca6c90584d83968c89b6b147f9ff"
+      },
+      "encounter": {
+        "reference": "Encounter/0d82cfc5c8df450f8477e9551f83688c"
+      }
+    },
+    "search": {
+      "mode": "match"
+    }
+  }, {
+    "fullUrl": "http://hapi-fhir:8080/fhir/Observation/5808a980236a4d0eaf673bee5c9f550f",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "5808a980236a4d0eaf673bee5c9f550f",
+      "meta": {
+        "versionId": "1",
+        "lastUpdated": "2024-06-20T13:08:52.113+00:00",
+        "source": "#vzl6kC19EzNGCNev"
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "laboratory",
+          "display": "Laboratory"
+        } ],
+        "text": "Laboratory"
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://loinc.org",
+          "code": "54038-5"
+        } ],
+        "text": "cervical cancer screening tests"
+      },
+      "subject": {
+        "reference": "Patient/2accca6c90584d83968c89b6b147f9ff"
+      },
+      "encounter": {
+        "reference": "Encounter/d5b9696cbe1047abbdc9291afd95c98e"
+      },
+      "valueCodeableConcept": {
+        "coding": [ {
+          "system": "http://cdr.aacahb.gov.et/cc-screen-result",
+          "code": "via-positive-cryo-thermo-coagulation-eligible",
+          "display": "VIA Positive: Eligible for Cryo/thermo-coagulation"
+        } ]
+      },
+      "method": {
+        "coding": [ {
+          "system": "http://cdr.aacahb.gov.et/cc-screen-method",
+          "code": "via-test",
+          "display": "VIA test"
+        } ],
+        "text": "VIA test"
+      }
+    },
+    "search": {
+      "mode": "match"
+    }
+  }, {
+    "fullUrl": "http://hapi-fhir:8080/fhir/Procedure/8958511e3f284743b4b412158694187e",
+    "resource": {
+      "resourceType": "Procedure",
+      "id": "8958511e3f284743b4b412158694187e",
+      "meta": {
+        "versionId": "1",
+        "lastUpdated": "2024-06-19T21:01:35.630+00:00",
+        "source": "#cOSJFUcyHPd1mmSN"
+      },
+      "status": "completed",
+      "category": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "108252007"
+        } ],
+        "text": "Laboratory procedure"
+      },
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "315124004",
+          "display": "Human immunodeficiency virus viral load"
+        } ],
+        "text": "viral load"
+      },
+      "subject": {
+        "reference": "Patient/2accca6c90584d83968c89b6b147f9ff"
+      },
+      "encounter": {
+        "reference": "Encounter/d5b9696cbe1047abbdc9291afd95c98e"
+      }
+    },
+    "search": {
+      "mode": "match"
+    }
+  }, {
+    "fullUrl": "http://hapi-fhir:8080/fhir/Observation/86830c62c91946048a0acc5aef7d7b35",
+    "resource": {
+      "resourceType": "Observation",
+      "id": "86830c62c91946048a0acc5aef7d7b35",
+      "meta": {
+        "versionId": "1",
+        "lastUpdated": "2024-06-20T13:08:52.113+00:00",
+        "source": "#vzl6kC19EzNGCNev"
+      },
+      "status": "final",
+      "category": [ {
+        "coding": [ {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "social-history",
+          "display": "Social History"
+        } ],
+        "text": "Social History"
+      } ],
+      "code": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "87276001",
+          "display": "Nutritional status"
+        } ],
+        "text": "Nutritional status"
+      },
+      "subject": {
+        "reference": "Patient/2accca6c90584d83968c89b6b147f9ff"
+      },
+      "encounter": {
+        "reference": "Encounter/d5b9696cbe1047abbdc9291afd95c98e"
+      },
+      "valueCodeableConcept": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "414915002",
+          "display": "Obese"
+        } ],
+        "text": "Obese"
+      }
+    },
+    "search": {
+      "mode": "match"
+    }
+  }, {
+    "fullUrl": "http://hapi-fhir:8080/fhir/MedicationStatement/01abf364b15f4ce9ab491a087d9af771",
+    "resource": {
+      "resourceType": "MedicationStatement",
+      "id": "01abf364b15f4ce9ab491a087d9af771",
+      "meta": {
+        "versionId": "1",
+        "lastUpdated": "2024-06-21T00:10:07.378+00:00",
+        "source": "#XskCTHO1502dQjNa"
+      },
+      "status": "completed",
+      "category": {
+        "coding": [ {
+          "system": "http://snomed.info/sct",
+          "code": "699618001"
+        } ],
+        "text": "Tuberculosis preventive therapy"
+      },
+      "subject": {
+        "reference": "Patient/2accca6c90584d83968c89b6b147f9ff"
+      },
+      "context": {
+        "reference": "Encounter/d5b9696cbe1047abbdc9291afd95c98e"
+      },
+      "reasonCode": [ {
+        "coding": [ {
+          "system": "http://cdr.aacahb.gov.et/prophylaxis-type"
+        } ]
+      } ]
+    },
+    "search": {
+      "mode": "match"
+    }
+  }, {
+    "fullUrl": "http://hapi-fhir:8080/fhir/QuestionnaireResponse/56a6681fe6794a90ba94449a7a104a47",
+    "resource": {
+      "resourceType": "QuestionnaireResponse",
+      "id": "56a6681fe6794a90ba94449a7a104a47",
+      "meta": {
+        "versionId": "1",
+        "lastUpdated": "2024-06-21T21:53:41.612+00:00",
+        "source": "#MG02WRq3GtI69QIK"
+      },
+      "questionnaire": "PregnancyStatus",
+      "status": "completed",
+      "subject": {
+        "reference": "Patient/2accca6c90584d83968c89b6b147f9ff"
+      },
+      "encounter": {
+        "reference": "Encounter/d5b9696cbe1047abbdc9291afd95c98e"
+      },
+      "item": [ {
+        "linkId": "pregnant",
+        "text": "Is Pregnant",
+        "answer": [ {
+          "valueBoolean": false,
+          "item": [ {
+            "linkId": "pregnant.want-to-be-pregnant",
+            "text": "Want to be pregnant"
+          } ]
+        } ]
+      }, {
+        "linkId": "is-breast-feeding",
+        "text": "Is breastfeeding"
+      } ]
+    },
+    "search": {
+      "mode": "match"
+    }
+  } ]
+}

@@ -1,64 +1,61 @@
 import axios from "axios";
-import _ from "lodash";
-import fs from "fs";
 import dotenv from "dotenv";
+import fs from "fs";
+
 dotenv.config();
 
 // ---------------- CONFIG ----------------
 const PATIENT_BATCH = 10;
 
+// resources under encounter to compare
 const RESOURCE_TYPES = [
-  "Encounter",
   "Observation",
-  "MedicationStatement",
   "MedicationDispense",
-  "Procedure",
   "Condition",
-  "DiagnosticReport",
-  "CarePlan",
-  "RelatedPerson",
-  "ServiceRequest",
-  "QuestionnaireResponse"
+  "Procedure",
+  "DiagnosticReport"
 ];
 
-const SEARCH_PARAMS = {
-  Encounter: "patient",
-  Observation: "patient",
-  MedicationStatement: "subject",
-  MedicationDispense: "patient",
-  Procedure: "subject",
-  Condition: "patient",
-  DiagnosticReport: "patient",
-  CarePlan: "subject",
-  RelatedPerson: "patient",
-  ServiceRequest: "subject",
-  QuestionnaireResponse: "subject"
+// IMPORTANT: encounter search parameter differs
+const ENCOUNTER_PARAMS = {
+  Observation: "encounter",
+  Condition: "encounter",
+  Procedure: "encounter",
+  DiagnosticReport: "encounter",
+  MedicationDispense: "context" // special case
 };
 
 // ---------------- SERVERS ----------------
 const serverA = {
   baseUrl: process.env.SERVER_A_URL,
-  auth: process.env.SERVER_A_USER ? {
-    username: process.env.SERVER_A_USER,
-    password: process.env.SERVER_A_PASS
-  } : null
+  auth: process.env.SERVER_A_USER
+    ? { username: process.env.SERVER_A_USER, password: process.env.SERVER_A_PASS }
+    : null
 };
 
 const serverB = {
   baseUrl: process.env.SERVER_B_URL,
-  auth: process.env.SERVER_B_USER ? {
-    username: process.env.SERVER_B_USER,
-    password: process.env.SERVER_B_PASS
-  } : null
+  auth: process.env.SERVER_B_USER
+    ? { username: process.env.SERVER_B_USER, password: process.env.SERVER_B_PASS }
+    : null
 };
 
-// ---------------- helpers ----------------
+// ---------------- HTTP ----------------
 async function request(server, url) {
-  const resp = await axios.get(url, { auth: server.auth });
-  return resp.data;
+  try {
+    const r = await axios.get(url, { auth: server.auth });
+    return r.data;
+  } catch (err) {
+    if (err.response?.status === 429) {
+      console.log("Rate limited... waiting 1s");
+      await new Promise(r => setTimeout(r, 1000));
+      return request(server, url);
+    }
+    throw err;
+  }
 }
 
-// fetch patients under organization
+// ---------------- FETCH PATIENTS ----------------
 async function fetchPatients(server, orgId) {
   const url =
     `${server.baseUrl}/Patient?_count=${PATIENT_BATCH}` +
@@ -68,75 +65,104 @@ async function fetchPatients(server, orgId) {
   return (bundle.entry || []).map(e => e.resource);
 }
 
-// fetch resource ids under patient
-async function fetchResourceIds(server, patientId, resourceType) {
+// ---------------- FETCH ENCOUNTERS ----------------
+async function fetchEncounters(server, patientId) {
 
-  const param = SEARCH_PARAMS[resourceType];
-  if (!param) return [];
-
-  const url =
-    `${server.baseUrl}/${resourceType}?${param}=Patient/${patientId}&_elements=id&_count=100`;
-
+  const url = `${server.baseUrl}/Encounter?patient=${patientId}&_count=100`;
   const bundle = await request(server, url);
-  return (bundle.entry || []).map(e => e.resource.id);
-}
 
-// gather all resources under patient
-async function gatherPatientData(server, patientId) {
+  const visits = {};
 
-  const data = {};
+  for (const e of (bundle.entry || [])) {
+    const enc = e.resource;
 
-  for (const type of RESOURCE_TYPES) {
-    const ids = await fetchResourceIds(server, patientId, type);
-    data[type] = ids;
+    const start = enc.period?.start?.substring(0, 10);
+    if (!start) continue;
+
+    // group by visit date
+    visits[start] = enc.id;
   }
 
-  return data;
+  return visits;
 }
 
-// compare counts
-function comparePatientData(id, a, b, output) {
+// ---------------- COUNT RESOURCES UNDER ENCOUNTER ----------------
+async function countResourcesForEncounter(server, encounterId, type) {
 
-  output.push(`\n=== Patient ${id} ===`);
+  const param = ENCOUNTER_PARAMS[type];
+  if (!param) return 0;
 
-  for (const type of RESOURCE_TYPES) {
-    const ca = a[type]?.length || 0;
-    const cb = b[type]?.length || 0;
+  const url =
+    `${server.baseUrl}/${type}?${param}=Encounter/${encounterId}&_summary=count`;
 
-    if (ca === cb)
-      output.push(`${type}: ${ca} ✔`);
-    else
-      output.push(`${type}: A=${ca} B=${cb} ❌`);
+  const bundle = await request(server, url);
+  return bundle.total || 0;
+}
+
+// ---------------- COMPARE ONE PATIENT ----------------
+async function comparePatient(patientId, out) {
+
+  out.push(`\n==============================`);
+  out.push(`Patient ${patientId}`);
+  out.push(`==============================`);
+
+  const encA = await fetchEncounters(serverA, patientId);
+  const encB = await fetchEncounters(serverB, patientId);
+
+  const visitDates = new Set([...Object.keys(encA), ...Object.keys(encB)]);
+
+  for (const date of visitDates) {
+
+    const idA = encA[date];
+    const idB = encB[date];
+
+    if (!idA || !idB) {
+      out.push(`Visit ${date}: Missing encounter ❌`);
+      continue;
+    }
+
+    out.push(`\nVisit ${date}`);
+
+    for (const type of RESOURCE_TYPES) {
+
+      const a = await countResourcesForEncounter(serverA, idA, type);
+      const b = await countResourcesForEncounter(serverB, idB, type);
+
+      if (a === b)
+        out.push(`   ${type}: ${a} ✔`);
+      else
+        out.push(`   ${type}: ${a} vs ${b} ❌`);
+    }
   }
 }
 
 // ---------------- MAIN ----------------
 async function run(orgId) {
 
-  const output = [];
+  const out = [];
 
-  console.log("Fetching patients from Server A...");
+  console.log("Fetching patients...");
   const patients = await fetchPatients(serverA, orgId);
 
-  for (const p of patients) {
-
-    const id = p.id;
-    console.log("Processing patient", id);
-
-    const dataA = await gatherPatientData(serverA, id);
-    const dataB = await gatherPatientData(serverB, id);
-
-    comparePatientData(id, dataA, dataB, output);
+  if (!patients.length) {
+    console.log("No patients found for organization.");
+    return;
   }
 
-  fs.writeFileSync("result.txt", output.join("\n"));
-  console.log("Done. Written to result.txt");
+  for (const p of patients) {
+    console.log("Processing patient", p.id);
+    await comparePatient(p.id, out);
+  }
+
+  fs.writeFileSync("visit-report.txt", out.join("\n"));
+  console.log("\nDone → visit-report.txt");
 }
 
 // ---------------- CLI ----------------
 const orgId = process.argv[2];
+
 if (!orgId) {
-  console.log("Usage: node compare-org <orgId>");
+  console.log("Usage: node compare-visits <orgId>");
   process.exit(1);
 }
 

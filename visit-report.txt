@@ -1,0 +1,934 @@
+
+==============================
+Patient 239280c3a64244ffb2b6025f745d266d
+==============================
+
+Visit 2022-04-13
+   Observation: 3 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 0 vs 1 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2021-04-14
+   Observation: 3 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 0 vs 1 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2020-08-10
+   Observation: 2 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 0 vs 1 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2020-07-09
+   Observation: 2 vs 3 ❌
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 0 vs 1 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2021-06-29
+   Observation: 3 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 0 vs 1 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2021-01-13
+   Observation: 2 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 0 vs 1 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2020-06-11
+   Observation: 2 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 0 vs 1 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2021-11-05
+   Observation: 4 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 2 ✔
+   DiagnosticReport: 1 ✔
+
+Visit 2020-11-09
+   Observation: 2 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 0 vs 1 ❌
+   DiagnosticReport: 0 ✔
+Visit 2023-01-09: Missing encounter ❌
+
+==============================
+Patient 2accca6c90584d83968c89b6b147f9ff
+==============================
+
+Visit 2023-05-15
+   Observation: 5 vs 3 ❌
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 5 vs 3 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2023-03-05
+   Observation: 5 vs 4 ❌
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 5 vs 4 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2022-08-08
+   Observation: 4 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 4 vs 3 ❌
+   DiagnosticReport: 1 ✔
+
+Visit 2022-05-25
+   Observation: 3 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 2 ✔
+   DiagnosticReport: 0 ✔
+
+Visit 2022-11-30
+   Observation: 5 vs 4 ❌
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 5 vs 3 ❌
+   DiagnosticReport: 0 ✔
+
+==============================
+Patient 51ce62ba195a451c91844e60079c5287
+==============================
+
+Visit 2020-06-29
+   Observation: 3 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 2 ✔
+   DiagnosticReport: 0 ✔
+
+Visit 2020-11-25
+   Observation: 3 vs 4 ❌
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 2 ✔
+   DiagnosticReport: 0 ✔
+
+Visit 2020-09-16
+   Observation: 4 vs 5 ❌
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 3 vs 2 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2021-08-19
+   Observation: 3 vs 4 ❌
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 2 ✔
+   DiagnosticReport: 0 ✔
+
+Visit 2020-04-30
+   Observation: 4 vs 5 ❌
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 4 vs 3 ❌
+   DiagnosticReport: 1 ✔
+
+Visit 2020-01-06
+   Observation: 3 vs 4 ❌
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 2 vs 1 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2021-05-19
+   Observation: 3 vs 4 ❌
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 2 ✔
+   DiagnosticReport: 0 ✔
+
+Visit 2019-12-04
+   Observation: 3 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 2 vs 1 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2020-12-16
+   Observation: 3 vs 4 ❌
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 2 ✔
+   DiagnosticReport: 0 ✔
+
+Visit 2020-02-28
+   Observation: 4 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 3 vs 2 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2019-11-06
+   Observation: 4 vs 3 ❌
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 3 vs 2 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2021-04-21
+   Observation: 4 vs 5 ❌
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 4 vs 3 ❌
+   DiagnosticReport: 1 ✔
+
+Visit 2019-10-10
+   Observation: 5 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 5 vs 3 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2022-06-09
+   Observation: 4 vs 5 ❌
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 3 vs 2 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2023-01-24
+   Observation: 5 vs 4 ❌
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 5 vs 3 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2023-11-30
+   Observation: 0 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 2 vs 1 ❌
+   DiagnosticReport: 0 ✔
+
+==============================
+Patient 0e1a9442746a499ca8e0806ced218172
+==============================
+
+Visit 2023-11-30
+   Observation: 1 vs 0 ❌
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 3 vs 2 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2022-07-05
+   Observation: 3 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 2 ✔
+   DiagnosticReport: 0 ✔
+
+Visit 2022-10-20
+   Observation: 4 vs 3 ❌
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 3 vs 2 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2022-06-07
+   Observation: 4 vs 3 ❌
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 3 vs 1 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2022-08-08
+   Observation: 3 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 2 ✔
+   DiagnosticReport: 0 ✔
+
+Visit 2023-04-01
+   Observation: 4 vs 3 ❌
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 3 vs 2 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2023-05-06
+   Observation: 4 vs 3 ❌
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 3 vs 2 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2023-03-05
+   Observation: 4 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 4 vs 3 ❌
+   DiagnosticReport: 1 ✔
+
+Visit 2023-06-04
+   Observation: 4 vs 3 ❌
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 3 vs 2 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2023-01-06
+   Observation: 4 vs 3 ❌
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 3 vs 2 ❌
+   DiagnosticReport: 0 ✔
+
+==============================
+Patient 804c01de79904201850852be7ed676e5
+==============================
+
+Visit 2022-04-17
+   Observation: 3 vs 2 ❌
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 3 vs 2 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2022-03-21
+   Observation: 4 vs 3 ❌
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 3 vs 2 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2022-07-15
+   Observation: 3 vs 2 ❌
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 3 vs 2 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2022-10-11
+   Observation: 5 vs 3 ❌
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 5 vs 3 ❌
+   DiagnosticReport: 0 ✔
+Visit 2023-05-09: Missing encounter ❌
+
+==============================
+Patient 85f8a5fc4ba5425f82e9756d7f4e05c3
+==============================
+
+Visit 2021-09-29
+   Observation: 4 vs 2 ❌
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 5 vs 3 ❌
+   DiagnosticReport: 0 ✔
+Visit 2021-12-10: Missing encounter ❌
+
+==============================
+Patient 863a8eef74334c4787c1c499ba8f20ee
+==============================
+
+Visit 2023-08-28
+   Observation: 5 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 6 vs 4 ❌
+   DiagnosticReport: 1 ✔
+
+Visit 2021-11-09
+   Observation: 5 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 6 vs 5 ❌
+   DiagnosticReport: 1 ✔
+
+Visit 2024-01-29
+   Observation: 0 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 2 vs 0 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2023-02-17
+   Observation: 4 vs 3 ❌
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 3 vs 2 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2022-07-10
+   Observation: 5 vs 4 ❌
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 6 vs 4 ❌
+   DiagnosticReport: 1 ✔
+
+Visit 2020-01-08
+   Observation: 3 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 2 ✔
+   DiagnosticReport: 0 ✔
+
+Visit 2021-01-01
+   Observation: 3 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 2 ✔
+   DiagnosticReport: 0 ✔
+
+Visit 2018-10-20
+   Observation: 3 vs 4 ❌
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 0 vs 1 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2017-11-29
+   Observation: 4 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 1 ✔
+   DiagnosticReport: 0 ✔
+
+Visit 2019-07-01
+   Observation: 3 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 2 ✔
+   DiagnosticReport: 0 ✔
+
+Visit 2021-01-29
+   Observation: 3 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 2 ✔
+   DiagnosticReport: 0 ✔
+
+Visit 2018-05-27
+   Observation: 3 vs 4 ❌
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 0 vs 1 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2019-05-26
+   Observation: 3 vs 4 ❌
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 2 ✔
+   DiagnosticReport: 0 ✔
+
+Visit 2020-05-07
+   Observation: 3 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 2 ✔
+   DiagnosticReport: 0 ✔
+
+Visit 2018-04-23
+   Observation: 4 vs 3 ❌
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 1 ✔
+   DiagnosticReport: 0 ✔
+
+Visit 2018-05-25
+   Observation: 3 vs 4 ❌
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 0 vs 1 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2022-02-07
+   Observation: 3 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 2 ✔
+   DiagnosticReport: 0 ✔
+
+Visit 2019-12-06
+   Observation: 3 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 2 ✔
+   DiagnosticReport: 0 ✔
+
+Visit 2019-02-28
+   Observation: 3 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 2 ✔
+   DiagnosticReport: 0 ✔
+
+Visit 2019-01-28
+   Observation: 3 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 2 ✔
+   DiagnosticReport: 0 ✔
+
+Visit 2020-10-06
+   Observation: 4 vs 3 ❌
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 4 vs 3 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2021-05-26
+   Observation: 3 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 2 ✔
+   DiagnosticReport: 0 ✔
+
+Visit 2020-08-04
+   Observation: 3 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 2 vs 1 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2020-03-24
+   Observation: 3 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 2 ✔
+   DiagnosticReport: 0 ✔
+
+Visit 2018-12-31
+   Observation: 3 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 2 vs 1 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2019-07-30
+   Observation: 3 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 2 ✔
+   DiagnosticReport: 0 ✔
+
+Visit 2020-06-03
+   Observation: 3 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 2 ✔
+   DiagnosticReport: 0 ✔
+
+Visit 2020-01-04
+   Observation: 3 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 2 ✔
+   DiagnosticReport: 0 ✔
+
+Visit 2021-06-24
+   Observation: 3 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 2 ✔
+   DiagnosticReport: 0 ✔
+
+Visit 2020-09-01
+   Observation: 3 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 2 ✔
+   DiagnosticReport: 0 ✔
+
+Visit 2019-09-05
+   Observation: 4 vs 3 ❌
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 4 vs 3 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2021-02-26
+   Observation: 3 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 2 ✔
+   DiagnosticReport: 0 ✔
+
+Visit 2018-01-24
+   Observation: 3 vs 4 ❌
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 0 vs 1 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2018-06-24
+   Observation: 3 vs 4 ❌
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 0 vs 1 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2018-11-17
+   Observation: 3 vs 4 ❌
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 0 vs 1 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2020-02-01
+   Observation: 3 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 2 ✔
+   DiagnosticReport: 0 ✔
+
+Visit 2018-03-23
+   Observation: 3 vs 4 ❌
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 0 vs 1 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2019-04-29
+   Observation: 3 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 0 vs 1 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2019-11-08
+   Observation: 3 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 2 ✔
+   DiagnosticReport: 0 ✔
+
+Visit 2019-03-27
+   Observation: 3 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 2 ✔
+   DiagnosticReport: 0 ✔
+
+Visit 2020-07-05
+   Observation: 3 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 2 ✔
+   DiagnosticReport: 0 ✔
+
+Visit 2018-02-21
+   Observation: 4 vs 5 ❌
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 2 vs 1 ❌
+   DiagnosticReport: 1 ✔
+
+Visit 2018-07-22
+   Observation: 3 vs 4 ❌
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 0 vs 1 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2021-08-17
+   Observation: 3 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 2 ✔
+   DiagnosticReport: 0 ✔
+
+Visit 2018-08-21
+   Observation: 3 vs 4 ❌
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 0 ✔
+   DiagnosticReport: 0 ✔
+
+Visit 2020-11-02
+   Observation: 3 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 2 ✔
+   DiagnosticReport: 0 ✔
+
+Visit 2018-11-27
+   Observation: 1 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 0 vs 1 ❌
+   DiagnosticReport: 0 ✔
+
+==============================
+Patient 8bd694cc53654876b4ed0fc8b63ad2c4
+==============================
+
+Visit 2022-08-03
+   Observation: 5 vs 6 ❌
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 6 vs 4 ❌
+   DiagnosticReport: 1 ✔
+
+Visit 2020-04-02
+   Observation: 3 vs 5 ❌
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 0 vs 1 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2021-06-30
+   Observation: 3 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 0 vs 1 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2020-03-20
+   Observation: 3 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 0 vs 1 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2020-11-24
+   Observation: 4 vs 3 ❌
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 2 ✔
+   DiagnosticReport: 0 ✔
+
+Visit 2021-02-23
+   Observation: 3 vs 4 ❌
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 0 vs 1 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2021-09-25
+   Observation: 3 vs 4 ❌
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 2 vs 1 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2020-04-22
+   Observation: 3 vs 4 ❌
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 0 vs 1 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2021-12-24
+   Observation: 3 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 2 ✔
+   DiagnosticReport: 0 ✔
+Visit 2023-01-09: Missing encounter ❌
+
+==============================
+Patient 8fa8bb1857824e1e84695da4b9a394d0
+==============================
+
+Visit 2023-05-21
+   Observation: 4 vs 3 ❌
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 3 vs 2 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2021-03-01
+   Observation: 3 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 0 vs 1 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2022-03-24
+   Observation: 4 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 4 vs 3 ❌
+   DiagnosticReport: 1 ✔
+
+Visit 2021-01-28
+   Observation: 3 vs 4 ❌
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 0 vs 1 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2020-12-31
+   Observation: 4 vs 3 ❌
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 1 ✔
+   DiagnosticReport: 0 ✔
+
+Visit 2021-09-30
+   Observation: 3 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 0 vs 1 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2021-04-27
+   Observation: 3 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 0 vs 1 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2021-05-17
+   Observation: 3 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 0 vs 1 ❌
+   DiagnosticReport: 0 ✔
+
+==============================
+Patient 8fb4f536293d4cf4b1c03de629599804
+==============================
+
+Visit 2022-10-05
+   Observation: 3 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 2 ✔
+   DiagnosticReport: 0 ✔
+
+Visit 2020-08-12
+   Observation: 3 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 0 vs 1 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2021-09-28
+   Observation: 4 vs 3 ❌
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 3 vs 2 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2022-07-25
+   Observation: 4 vs 3 ❌
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 3 vs 2 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2022-03-28
+   Observation: 4 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 4 vs 3 ❌
+   DiagnosticReport: 1 ✔
+
+Visit 2020-07-09
+   Observation: 3 vs 4 ❌
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 0 vs 1 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2021-01-11
+   Observation: 3 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 0 vs 1 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2020-12-14
+   Observation: 3 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 0 vs 1 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2021-04-07
+   Observation: 3 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 0 vs 1 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2020-11-30
+   Observation: 3 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 0 vs 1 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2020-10-14
+   Observation: 3 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 0 vs 1 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2021-12-28
+   Observation: 3 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 2 ✔
+   DiagnosticReport: 0 ✔
+
+Visit 2022-05-26
+   Observation: 3 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 2 ✔
+   DiagnosticReport: 0 ✔
+
+Visit 2022-06-24
+   Observation: 3 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 2 ✔
+   DiagnosticReport: 0 ✔
+
+Visit 2022-04-25
+   Observation: 3 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 2 ✔
+   DiagnosticReport: 0 ✔
+
+Visit 2020-06-11
+   Observation: 3 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 0 vs 1 ❌
+   DiagnosticReport: 0 ✔
+
+Visit 2021-04-27
+   Observation: 3 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 2 ✔
+   DiagnosticReport: 0 ✔
+
+Visit 2021-05-26
+   Observation: 3 ✔
+   MedicationDispense: 1 ✔
+   Condition: 0 ✔
+   Procedure: 2 ✔
+   DiagnosticReport: 0 ✔
+Visit 2023-03-10: Missing encounter ❌

@@ -1,52 +1,130 @@
-=== Comparing Patient/51ce62ba195a451c91844e60079c5287 ===
-⚠️ Patients differ. Differences:
-{
-  "extension.2": {
-    "A": {
-      "url": "http://cdr.aacahb.gov.et/TargetPopulationGroup",
-      "valueString": "General population"
-    }
-  }
-}
-=== Comparing Patient/0e1a9442746a499ca8e0806ced218172 ===
-✅ Patients are identical
-=== Comparing Patient/804c01de79904201850852be7ed676e5 ===
-⚠️ Patients differ. Differences:
-{
-  "extension.1.valueString": {
-    "A": "No education",
-    "B": "No Education"
-  },
-  "extension.2": {
-    "A": {
-      "url": "http://cdr.aacahb.gov.et/TargetPopulationGroup",
-      "valueString": "General population"
-    }
-  }
-}
-=== Comparing Patient/85f8a5fc4ba5425f82e9756d7f4e05c3 ===
-✅ Patients are identical
-=== Comparing Patient/863a8eef74334c4787c1c499ba8f20ee ===
-✅ Patients are identical
-=== Comparing Patient/8bd694cc53654876b4ed0fc8b63ad2c4 ===
-✅ Patients are identical
-=== Comparing Patient/8fa8bb1857824e1e84695da4b9a394d0 ===
-⚠️ Patients differ. Differences:
-{
-  "extension.1.valueString": {
-    "A": "No education",
-    "B": "No Education"
-  }
-}
-=== Comparing Patient/8fb4f536293d4cf4b1c03de629599804 ===
-✅ Patients are identical
-=== Comparing Patient/99cffeb73c83411d8b18081e9c9a007d ===
-⚠️ Patients differ. Differences:
-{
-  "extension.1.valueString": {
-    "A": "No education",
-    "B": "No Education"
-  }
-}
-=== Comparing Patient/a7be1cdf637a4899a84cfb3b7a78f1d9 ===
-✅ Patients are identical
+
+=== Patient 239280c3a64244ffb2b6025f745d266d ===
+Encounter: A=10 B=9 ❌
+Observation: 24 ✔
+MedicationStatement: A=10 B=9 ❌
+MedicationDispense: A=10 B=9 ❌
+Procedure: A=4 B=10 ❌
+Condition: 0 ✔
+DiagnosticReport: A=2 B=1 ❌
+CarePlan: 0 ✔
+RelatedPerson: A=0 B=1 ❌
+ServiceRequest: 0 ✔
+QuestionnaireResponse: A=10 B=9 ❌
+
+=== Patient 2accca6c90584d83968c89b6b147f9ff ===
+Encounter: 5 ✔
+Observation: A=22 B=18 ❌
+MedicationStatement: 10 ✔
+MedicationDispense: 5 ✔
+Procedure: A=21 B=15 ❌
+Condition: 0 ✔
+DiagnosticReport: 1 ✔
+CarePlan: A=3 B=0 ❌
+RelatedPerson: A=0 B=1 ❌
+ServiceRequest: 0 ✔
+QuestionnaireResponse: A=10 B=11 ❌
+
+=== Patient 51ce62ba195a451c91844e60079c5287 ===
+Encounter: 16 ✔
+Observation: A=55 B=62 ❌
+MedicationStatement: A=23 B=31 ❌
+MedicationDispense: 16 ✔
+Procedure: A=46 B=33 ❌
+Condition: 0 ✔
+DiagnosticReport: 2 ✔
+CarePlan: A=2 B=0 ❌
+RelatedPerson: A=0 B=1 ❌
+ServiceRequest: 0 ✔
+QuestionnaireResponse: 30 ✔
+
+=== Patient 0e1a9442746a499ca8e0806ced218172 ===
+Encounter: 10 ✔
+Observation: A=35 B=28 ❌
+MedicationStatement: A=25 B=29 ❌
+MedicationDispense: 10 ✔
+Procedure: A=29 B=20 ❌
+Condition: 0 ✔
+DiagnosticReport: 1 ✔
+CarePlan: 0 ✔
+RelatedPerson: 0 ✔
+ServiceRequest: 0 ✔
+QuestionnaireResponse: A=10 B=12 ❌
+
+=== Patient 804c01de79904201850852be7ed676e5 ===
+Encounter: A=5 B=4 ❌
+Observation: A=16 B=10 ❌
+MedicationStatement: A=10 B=8 ❌
+MedicationDispense: A=5 B=4 ❌
+Procedure: A=18 B=9 ❌
+Condition: 0 ✔
+DiagnosticReport: A=1 B=0 ❌
+CarePlan: A=1 B=0 ❌
+RelatedPerson: 0 ✔
+ServiceRequest: 0 ✔
+QuestionnaireResponse: 9 ✔
+
+=== Patient 85f8a5fc4ba5425f82e9756d7f4e05c3 ===
+Encounter: A=2 B=1 ❌
+Observation: A=5 B=2 ❌
+MedicationStatement: 2 ✔
+MedicationDispense: A=2 B=1 ❌
+Procedure: A=9 B=3 ❌
+Condition: 0 ✔
+DiagnosticReport: A=1 B=0 ❌
+CarePlan: A=1 B=0 ❌
+RelatedPerson: 0 ✔
+ServiceRequest: 0 ✔
+QuestionnaireResponse: A=3 B=2 ❌
+
+=== Patient 863a8eef74334c4787c1c499ba8f20ee ===
+Encounter: 48 ✔
+Observation: 100 ✔
+MedicationStatement: A=71 B=78 ❌
+MedicationDispense: 48 ✔
+Procedure: A=87 B=85 ❌
+Condition: 0 ✔
+DiagnosticReport: 4 ✔
+CarePlan: A=5 B=1 ❌
+RelatedPerson: A=0 B=1 ❌
+ServiceRequest: 0 ✔
+QuestionnaireResponse: A=74 B=93 ❌
+
+=== Patient 8bd694cc53654876b4ed0fc8b63ad2c4 ===
+Encounter: A=10 B=9 ❌
+Observation: A=31 B=35 ❌
+MedicationStatement: 14 ✔
+MedicationDispense: A=10 B=9 ❌
+Procedure: A=16 B=14 ❌
+Condition: 0 ✔
+DiagnosticReport: A=2 B=1 ❌
+CarePlan: A=2 B=0 ❌
+RelatedPerson: A=0 B=1 ❌
+ServiceRequest: 0 ✔
+QuestionnaireResponse: 19 ✔
+
+=== Patient 8fa8bb1857824e1e84695da4b9a394d0 ===
+Encounter: 8 ✔
+Observation: A=27 B=26 ❌
+MedicationStatement: 23 ✔
+MedicationDispense: 8 ✔
+Procedure: A=8 B=11 ❌
+Condition: 0 ✔
+DiagnosticReport: 1 ✔
+CarePlan: 0 ✔
+RelatedPerson: A=0 B=1 ❌
+ServiceRequest: 0 ✔
+QuestionnaireResponse: A=8 B=9 ❌
+
+=== Patient 8fb4f536293d4cf4b1c03de629599804 ===
+Encounter: A=19 B=18 ❌
+Observation: A=58 B=56 ❌
+MedicationStatement: A=19 B=20 ❌
+MedicationDispense: A=19 B=18 ❌
+Procedure: A=26 B=29 ❌
+Condition: 0 ✔
+DiagnosticReport: A=2 B=1 ❌
+CarePlan: 0 ✔
+RelatedPerson: 0 ✔
+ServiceRequest: 0 ✔
+QuestionnaireResponse: A=19 B=18 ❌

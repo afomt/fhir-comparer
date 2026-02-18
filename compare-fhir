@@ -1,124 +1,143 @@
-// compare-patients.js
 import axios from "axios";
 import _ from "lodash";
 import fs from "fs";
+import dotenv from "dotenv";
+dotenv.config();
 
-// -----------------------------
-// Strip metadata + identifiers
-// -----------------------------
-function stripMetadata(resource) {
-  if (!resource) return null;
-  const cloned = _.cloneDeep(resource);
-  delete cloned.meta;
-  delete cloned.text;
-  delete cloned.contained;
-  delete cloned.identifier;
-  return cloned;
+// ---------------- CONFIG ----------------
+const PATIENT_BATCH = 10;
+
+const RESOURCE_TYPES = [
+  "Encounter",
+  "Observation",
+  "MedicationStatement",
+  "MedicationDispense",
+  "Procedure",
+  "Condition",
+  "DiagnosticReport",
+  "CarePlan",
+  "RelatedPerson",
+  "ServiceRequest",
+  "QuestionnaireResponse"
+];
+
+const SEARCH_PARAMS = {
+  Encounter: "patient",
+  Observation: "patient",
+  MedicationStatement: "subject",
+  MedicationDispense: "patient",
+  Procedure: "subject",
+  Condition: "patient",
+  DiagnosticReport: "patient",
+  CarePlan: "subject",
+  RelatedPerson: "patient",
+  ServiceRequest: "subject",
+  QuestionnaireResponse: "subject"
+};
+
+// ---------------- SERVERS ----------------
+const serverA = {
+  baseUrl: process.env.SERVER_A_URL,
+  auth: process.env.SERVER_A_USER ? {
+    username: process.env.SERVER_A_USER,
+    password: process.env.SERVER_A_PASS
+  } : null
+};
+
+const serverB = {
+  baseUrl: process.env.SERVER_B_URL,
+  auth: process.env.SERVER_B_USER ? {
+    username: process.env.SERVER_B_USER,
+    password: process.env.SERVER_B_PASS
+  } : null
+};
+
+// ---------------- helpers ----------------
+async function request(server, url) {
+  const resp = await axios.get(url, { auth: server.auth });
+  return resp.data;
 }
 
-// -----------------------------
-// Recursive deep diff
-// -----------------------------
-function deepDiff(obj1, obj2, path = "") {
-  let changes = {};
-  const keys = new Set([...Object.keys(obj1 || {}), ...Object.keys(obj2 || {})]);
-  for (const key of keys) {
-    const fullPath = path ? `${path}.${key}` : key;
-    if (_.isEqual(obj1?.[key], obj2?.[key])) continue;
-    if (_.isObject(obj1?.[key]) && _.isObject(obj2?.[key])) {
-      Object.assign(changes, deepDiff(obj1[key], obj2[key], fullPath));
-    } else {
-      changes[fullPath] = { A: obj1?.[key], B: obj2?.[key] };
-    }
-  }
-  return changes;
+// fetch patients under organization
+async function fetchPatients(server, orgId) {
+  const url =
+    `${server.baseUrl}/Patient?_count=${PATIENT_BATCH}` +
+    `&organization=Organization/${orgId}`;
+
+  const bundle = await request(server, url);
+  return (bundle.entry || []).map(e => e.resource);
 }
 
-// -----------------------------
-// Fetch patients from Server A using offset + count
-// -----------------------------
-async function fetchPatientsFromServerA(baseUrl, offset, count, auth = null, orgId = null) {
-  let url = `${baseUrl}/Patient?_count=${count}&_getpagesoffset=${offset}&_sort=_lastUpdated`;
-  if (orgId) url += `&organization=${orgId}`;
+// fetch resource ids under patient
+async function fetchResourceIds(server, patientId, resourceType) {
 
-  const options = {};
-  if (auth) options.auth = { username: auth.username, password: auth.password };
-  const response = await axios.get(url, options);
-  return (response.data.entry || []).map(e => e.resource);
+  const param = SEARCH_PARAMS[resourceType];
+  if (!param) return [];
+
+  const url =
+    `${server.baseUrl}/${resourceType}?${param}=Patient/${patientId}&_elements=id&_count=100`;
+
+  const bundle = await request(server, url);
+  return (bundle.entry || []).map(e => e.resource.id);
 }
 
-// -----------------------------
-// Fetch single patient from Server B
-// -----------------------------
-async function fetchPatientFromServerB(server, patientId) {
-  try {
-    const url = `${server.baseUrl}/Patient/${patientId}`;
-    const options = {};
-    if (server.auth) options.auth = server.auth;
-    const resp = await axios.get(url, options);
-    return resp.data;
-  } catch (err) {
-    if (err.response?.status === 404) return null;
-    throw err;
-  }
-}
+// gather all resources under patient
+async function gatherPatientData(server, patientId) {
 
-// -----------------------------
-// Compare patients
-// -----------------------------
-async function comparePatients(serverA, serverB, offset, pageSize, outputFile, orgId = null) {
-  const results = [];
+  const data = {};
 
-  const patientsA = await fetchPatientsFromServerA(serverA.baseUrl, offset, pageSize, serverA.auth, orgId);
-  if (patientsA.length === 0) {
-    console.log("No patients found in this page.");
-    return;
-  }
-
-  for (const patient of patientsA) {
-    const patientId = patient.id;
-    results.push(`=== Comparing Patient/${patientId} ===`);
-
-    // Fetch patient from Server B
-    const patientB = await fetchPatientFromServerB(serverB, patientId);
-    if (!patientB) {
-      results.push(`❌ Patient/${patientId} missing on Server B`);
-      continue;
-    }
-
-    // Compare stripped objects
-    const strippedA = stripMetadata(patient);
-    const strippedB = stripMetadata(patientB);
-
-    if (_.isEqual(strippedA, strippedB)) {
-      results.push(`✅ Patients are identical`);
-    } else {
-      results.push(`⚠️ Patients differ. Differences:`);
-      results.push(JSON.stringify(deepDiff(strippedA, strippedB), null, 2));
-    }
+  for (const type of RESOURCE_TYPES) {
+    const ids = await fetchResourceIds(server, patientId, type);
+    data[type] = ids;
   }
 
-  fs.appendFileSync(outputFile, results.join("\n") + "\n", "utf8");
-  console.log(`✅ Finished comparing page (offset=${offset}, pageSize=${pageSize})`);
+  return data;
 }
 
-// -----------------------------
-// CLI
-// -----------------------------
-const args = process.argv.slice(2);
-if (args.length < 7) {
-  console.error("Usage:");
-  console.error("  node compare-patients.js <serverAUrl> <username> <password> <serverBUrl> <outputFile> <offset> <pageSize> [orgId]");
+// compare counts
+function comparePatientData(id, a, b, output) {
+
+  output.push(`\n=== Patient ${id} ===`);
+
+  for (const type of RESOURCE_TYPES) {
+    const ca = a[type]?.length || 0;
+    const cb = b[type]?.length || 0;
+
+    if (ca === cb)
+      output.push(`${type}: ${ca} ✔`);
+    else
+      output.push(`${type}: A=${ca} B=${cb} ❌`);
+  }
+}
+
+// ---------------- MAIN ----------------
+async function run(orgId) {
+
+  const output = [];
+
+  console.log("Fetching patients from Server A...");
+  const patients = await fetchPatients(serverA, orgId);
+
+  for (const p of patients) {
+
+    const id = p.id;
+    console.log("Processing patient", id);
+
+    const dataA = await gatherPatientData(serverA, id);
+    const dataB = await gatherPatientData(serverB, id);
+
+    comparePatientData(id, dataA, dataB, output);
+  }
+
+  fs.writeFileSync("result.txt", output.join("\n"));
+  console.log("Done. Written to result.txt");
+}
+
+// ---------------- CLI ----------------
+const orgId = process.argv[2];
+if (!orgId) {
+  console.log("Usage: node compare-org <orgId>");
   process.exit(1);
 }
 
-const [serverAUrl, username, password, serverBUrl, outputFile, offsetArg, pageSizeArg, orgId] = args;
-const offset = parseInt(offsetArg, 10);
-const pageSize = parseInt(pageSizeArg, 10);
-
-const serverA = { baseUrl: serverAUrl, auth: { username, password } };
-const serverB = { baseUrl: serverBUrl, auth: null }; // adjust if Server B needs auth
-
-(async () => {
-  await comparePatients(serverA, serverB, offset, pageSize, outputFile, orgId);
-})();
+run(orgId);
